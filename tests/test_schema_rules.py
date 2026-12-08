@@ -260,37 +260,11 @@ def test_names_apart_from_neighbours():
             for key in slots.keys() & their_slots.keys()
             if slots[key] != their_slots[key]
         }
-        if name == "cve.yaml":
-            differing -= _module_attributes()
         assert differing == SHARED_WITH_NEIGHBOURS[name], (name, sorted(differing))
 
 
-def _module_attributes():
-    """The attributes of the vendored CVSS module, by name."""
-    module = _load(SCHEMA_DIR / "cve" / "cve_cvss.yaml")
-    return {
-        attr
-        for cls in module["classes"].values()
-        for attr in (cls.get("attributes") or {})
-    }
 
 
-def test_lokf_0_9_0_leaves_the_modules_attributes_in_this_namespace():
-    """lokf 0.9.0 pins the IRI of a class, slot and enum of a module whose default
-    prefix differs, and not of an attribute, so the copy gives the CVSS module's
-    attributes this schema's namespace, where the source gives them cve:. lokf's main
-    branch pins them too. This fails when a newer lokf does, and then this test and
-    the exclusion in test_names_apart_from_neighbours go."""
-    copy = _load(COPY)
-    assert copy["default_prefix"] == "nist_nvd"
-    for cls in ("CvssV20", "CvssV40"):
-        assert not [
-            name
-            for name, attr in copy["classes"][cls]["attributes"].items()
-            if (attr or {}).get("slot_uri")
-        ], cls
-    assert copy["classes"]["CvssV31"]["class_uri"] == "cve:CvssV31"
-    assert copy["slots"]["vectorString"]["slot_uri"] == "cve:vectorString"
 
 
 def test_the_copy_holds_lmodel_cves_cvss_classes():
