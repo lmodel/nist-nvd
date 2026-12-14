@@ -4,7 +4,8 @@ scripts/check_upstream_release.py reads NIST's JSON schemas and compares each
 with its pinned hash. These tests replace its one network call, `_get`, or its
 opener, so they run offline. They show what the report says and how the script
 exits in each case it knows: nothing moved, a changed file, a file gone, a copy
-that differs, and a check that could not run, which is not called a change.
+that differs, and a check that could not run, which is not called a change. A
+busy server is asked again, and the tests replace the wait too.
 """
 
 import hashlib
@@ -213,6 +214,93 @@ def test_get_refuses_an_answer_larger_than_the_cap(watch, monkeypatch):
     monkeypatch.setattr(watch, "_open", lambda req, timeout: big)
     with pytest.raises(ValueError, match="larger than"):
         watch._get(watch.BASE + "cve_api_json_2.0.schema")
+
+
+class _Answer(io.BytesIO):
+    """An answer as the opener gives it, which the script reads in a with block."""
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *args):
+        return False
+
+
+def _refusal(code):
+    return urllib.error.HTTPError("u", code, "Refused", {}, io.BytesIO(b""))
+
+
+def _opener(answers):
+    """An opener that gives each answer in turn, raising one that is an error."""
+
+    def open_(req, timeout):
+        answer = answers.pop(0)
+        if isinstance(answer, Exception):
+            raise answer
+        return _Answer(answer)
+
+    return open_
+
+
+@pytest.mark.parametrize("code", [503, 429])
+def test_a_busy_server_is_asked_again_after_each_wait(watch, monkeypatch, code):
+    waits = []
+    monkeypatch.setattr(watch, "_sleep", waits.append)
+    monkeypatch.setattr(
+        watch, "_open", _opener([_refusal(code), _refusal(code), b"{}"])
+    )
+    assert watch._get(watch.BASE + "cve_api_json_2.0.schema") == b"{}"
+    assert waits == list(watch.RETRY_WAITS)
+
+
+@pytest.mark.parametrize("code", [403, 404, 500])
+def test_another_refusal_is_not_asked_again(watch, monkeypatch, code):
+    waits = []
+    monkeypatch.setattr(watch, "_sleep", waits.append)
+    monkeypatch.setattr(watch, "_open", _opener([_refusal(code), b"{}"]))
+    with pytest.raises(urllib.error.HTTPError):
+        watch._get(watch.BASE + "cve_api_json_2.0.schema")
+    assert waits == []
+
+
+def test_a_file_answered_after_a_busy_answer_is_checked(watch, monkeypatch, tmp_path):
+    """A 503 and then the file is a real result, so the run exits 0, not 2."""
+    get = watch._get
+    bodies = _unchanged(watch, monkeypatch)
+    monkeypatch.setattr(watch, "_get", get)
+    name = "cpe_api_json_2.0.schema"
+    refused = {name: [_refusal(503)]}
+
+    def open_(req, timeout):
+        asked = req.full_url[len(watch.BASE) :]
+        if refused.get(asked):
+            raise refused[asked].pop()
+        return _Answer(bodies[asked])
+
+    waits = []
+    monkeypatch.setattr(watch, "_sleep", waits.append)
+    monkeypatch.setattr(watch, "_open", open_)
+    code, text = _run(watch, tmp_path)
+    assert code == 0, text
+    assert f"`{name}` answers with its pinned hash." in text
+    assert waits == [watch.RETRY_WAITS[0]]
+
+
+def test_the_waits_of_a_run_stop_at_its_budget(watch, monkeypatch, tmp_path):
+    """A server that refuses every request costs the run no more than its
+    budget of waiting, and the report says that no check could run."""
+    waits = []
+    monkeypatch.setattr(watch, "_sleep", waits.append)
+
+    def busy(req, timeout):
+        raise _refusal(503)
+
+    monkeypatch.setattr(watch, "_open", busy)
+    code, text = _run(watch, tmp_path)
+    assert code == 2, text
+    assert waits[: len(watch.RETRY_WAITS)] == list(watch.RETRY_WAITS)
+    assert sum(waits) <= watch.RETRY_BUDGET
+    assert text.count("could not run") == len(watch.PINNED_SHA256)
 
 
 @pytest.mark.parametrize(

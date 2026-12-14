@@ -8,6 +8,7 @@ The `v0.0.0` tag is a baseline, not a release: it marks where versioning starts 
 
 ### Fixed
 
+- **The upstream watch asks NIST again after a 503 or 429, 30 and then 60 seconds later, before it reports that a check could not run.**
 - **The shell lint runs the runner image's shellcheck instead of downloading one.**
 
 ### Changed
