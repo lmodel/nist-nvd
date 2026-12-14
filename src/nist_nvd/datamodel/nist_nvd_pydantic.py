@@ -70,8 +70,8 @@ linkml_meta = LinkMLMeta({'annotations': {'upstream_sha256': {'tag': 'upstream_s
                                          'value': '2b9c4e8ab7e6e42aa17ea787f58167beff47c119c6f291405f86ac19c6149e01'}},
      'comments': ["The version is the edition of NVD's vulnerability schema, as "
                   "its title names it. Each module's header carries the edition of "
-                  'its own schema: 2.0 for the product and match-string responses, '
-                  'and 2.0.1 for the change history. '
+                  'its own schema: 2.0.1 for the product response and the change '
+                  'history, and 2.0 for the match-string response. '
                   "scripts/check_upstream_release.py compares each file's SHA-256 "
                   'with its pin, since NIST changes them in place with no release.',
                   'NVD has four kinds of response and no document that holds them, '
@@ -3252,7 +3252,7 @@ class NvdCpeReference(ConfiguredBaseModel):
 
     @field_validator('ref')
     def pattern_ref(cls, v):
-        pattern=re.compile(r"^([A-Za-z][A-Za-z0-9+.-]+):(\/\/([^@]+@)?([A-Za-z0-9.\-_~]+)(:\d+)?)?((?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@])+(?:\/(?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@])*)*|(?:\/(?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\x27()*+,;=:@])+)*)?(\?(?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@]|[/?])*)?(\#(?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@]|[/?])*)?$")
+        pattern=re.compile(r"^([A-Za-z][A-Za-z0-9+.-]+):(\/\/([^@]+@)?([A-Za-z0-9.\-_~]+)(:\d+)?)?((?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@])+(?:\/(?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@])*)*|(?:\/(?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\x27()*+,;=:@])+)*)?(\?(?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@]|[/?])*)?(\#(?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@]|[/?])*)?$")
         if isinstance(v, list):
             for element in v:
                 if isinstance(element, str) and not pattern.search(element):

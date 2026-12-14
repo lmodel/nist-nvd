@@ -51,12 +51,13 @@ HOST = "csrc.nist.gov"
 # The most the script reads of one answer. The largest file is about 15 kB.
 MAX_BYTES = 5_000_000
 
-# Each file's path under BASE, and its SHA-256 as read on 2026-11-03.
+# Each file's path under BASE, and its SHA-256 as read on 2026-11-03, or on
+# 2026-12-14 for the product schema, which NIST moved to edition 2.0.1.
 # tests/test_upstream.py holds the copies under upstream/ and the schema
 # modules' headers to these pins. Move them together when the schema moves.
 PINNED_SHA256 = {
     "cve_api_json_2.0.schema": "2b9c4e8ab7e6e42aa17ea787f58167beff47c119c6f291405f86ac19c6149e01",
-    "cpe_api_json_2.0.schema": "102ae482c48e8edfdd56ebae4e9d487675bf6499c4ee5479732a6b1b9e81df36",
+    "cpe_api_json_2.0.schema": "1868b1fd36ac8c809651c5388a374191c8e73dbfefe3a472bb26413e8c5313bc",
     "cpematch_api_json_2.0.schema": "3e0bbadfe51a7f73f9fb4417889a9f5fe37ed47de1e3cd125db97b3b130e15c0",
     "cve_history_api_json_2.0.schema": "6c037873ddf8c8fe9a54d26c3438dd8d77cf0a8b3e375c04e171d6dc7b71b415",
     "ssvc-v2.0.3.json": "9d38b0ba856929d63b02025057ee0ba0a7844fe41fd5f176798d4aea4f2bedb9",

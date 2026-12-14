@@ -5,14 +5,14 @@ title: NVD products
 description: >-
   The response of the NVD product API: the Common Platform Enumeration (CPE)
   names that NVD holds, their titles, references and deprecations.
-version: "2.0"
+version: "2.0.1"
 source: https://csrc.nist.gov/schema/nvd/api/2.0/cpe_api_json_2.0.schema
 license: Apache-2.0
 see_also:
   - https://lmodel.github.io/nist-nvd
   - https://nvd.nist.gov/developers/products
 annotations:
-  upstream_sha256: 102ae482c48e8edfdd56ebae4e9d487675bf6499c4ee5479732a6b1b9e81df36
+  upstream_sha256: 1868b1fd36ac8c809651c5388a374191c8e73dbfefe3a472bb26413e8c5313bc
 default_prefix: nist_nvd
 default_range: string
 
@@ -174,7 +174,7 @@ classes:
       ref:
         description: The page's address.
         required: true
-        pattern: ^([A-Za-z][A-Za-z0-9+.-]+):(\/\/([^@]+@)?([A-Za-z0-9.\-_~]+)(:\d+)?)?((?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@])+(?:\/(?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@])*)*|(?:\/(?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\x27()*+,;=:@])+)*)?(\?(?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@]|[/?])*)?(\#(?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@]|[/?])*)?$
+        pattern: ^([A-Za-z][A-Za-z0-9+.-]+):(\/\/([^@]+@)?([A-Za-z0-9.\-_~]+)(:\d+)?)?((?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@])+(?:\/(?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@])*)*|(?:\/(?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\x27()*+,;=:@])+)*)?(\?(?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@]|[/?])*)?(\#(?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@]|[/?])*)?$
         comments:
           - >-
             NVD's own pattern, with its single quote written as \x27, which means

@@ -391,7 +391,7 @@ xsd:string a rdfs:Datatype ;
 	rdfs:label "nist_nvd" ;
 	rdfs:seeAlso <https://lmodel.github.io/nist-nvd> , <https://nvd.nist.gov/developers/start-here> ;
 	skos:definition "A LinkML model of the JSON responses of the NVD API 2.0, from the JSON schemas NIST publishes: vulnerabilities, products, match strings and change history. NVD's own keys are the schema's keys, so a real response validates unchanged." ;
-	skos:note "NVD has four kinds of response and no document that holds them, so each response module marks its own response as a tree root, and the generators write NvdCveResponse as the top class. Name the kind when validating, with linkml-validate -C NvdCpeResponse." , "The version is the edition of NVD's vulnerability schema, as its title names it. Each module's header carries the edition of its own schema: 2.0 for the product and match-string responses, and 2.0.1 for the change history. scripts/check_upstream_release.py compares each file's SHA-256 with its pin, since NIST changes them in place with no release." ;
+	skos:note "NVD has four kinds of response and no document that holds them, so each response module marks its own response as a tree root, and the generators write NvdCveResponse as the top class. Name the kind when validating, with linkml-validate -C NvdCpeResponse." , "The version is the edition of NVD's vulnerability schema, as its title names it. Each module's header carries the edition of its own schema: 2.0.1 for the product response and the change history, and 2.0 for the match-string response. scripts/check_upstream_release.py compares each file's SHA-256 with its pin, since NIST changes them in place with no release." ;
 	nist_nvd:upstream_sha256 "2b9c4e8ab7e6e42aa17ea787f58167beff47c119c6f291405f86ac19c6149e01" .
 nist_nvd:CvssAttackComplexity\#HIGH a owl:Class ;
 	rdfs:label "HIGH" ;
@@ -1400,7 +1400,7 @@ nist_nvd:NvdCveTagName a owl:Class ;
 	linkml:permissible_values nist_nvd:NvdCveTagName\#disputed , nist_nvd:NvdCveTagName\#exclusively-hosted-service , nist_nvd:NvdCveTagName\#unsupported-when-assigned .
 nist_nvd:NvdCvssMetricV2 a owl:Class ;
 	rdfs:label "NvdCvssMetricV2" ;
-	rdfs:subClassOf _:c14n1003 , _:c14n120 , _:c14n130 , _:c14n133 , _:c14n147 , _:c14n17 , _:c14n198 , _:c14n213 , _:c14n214 , _:c14n224 , _:c14n230 , _:c14n264 , _:c14n329 , _:c14n370 , _:c14n398 , _:c14n402 , _:c14n405 , _:c14n461 , _:c14n488 , _:c14n521 , _:c14n563 , _:c14n571 , _:c14n648 , _:c14n670 , _:c14n74 , _:c14n743 , _:c14n757 , _:c14n762 , _:c14n784 , _:c14n839 , _:c14n880 , _:c14n94 , _:c14n952 ;
+	rdfs:subClassOf _:c14n1003 , _:c14n120 , _:c14n130 , _:c14n133 , _:c14n148 , _:c14n17 , _:c14n198 , _:c14n213 , _:c14n214 , _:c14n224 , _:c14n230 , _:c14n264 , _:c14n329 , _:c14n370 , _:c14n398 , _:c14n402 , _:c14n405 , _:c14n461 , _:c14n488 , _:c14n521 , _:c14n563 , _:c14n571 , _:c14n648 , _:c14n670 , _:c14n74 , _:c14n743 , _:c14n757 , _:c14n762 , _:c14n784 , _:c14n839 , _:c14n880 , _:c14n94 , _:c14n952 ;
 	skos:altLabel "cvss-v2" ;
 	skos:closeMatch <http://w3id.org/sepses/vocab/ref/cvss#CVSS2BaseMetric> ;
 	skos:definition "A CVSS 2.0 score, who gave it, and NVD's figures beside it." ;
@@ -2778,7 +2778,7 @@ _:c14n1178 rdf:first _:c14n1175 ;
 _:c14n1179 rdf:first _:c14n1180 ;
 	rdf:rest rdf:nil .
 _:c14n118 a owl:Restriction ;
-	owl:allValuesFrom _:c14n1404 ;
+	owl:allValuesFrom _:c14n1402 ;
 	owl:onProperty nist_nvd:vendor .
 _:c14n1180 a rdfs:Datatype ;
 	owl:onDatatype xsd:integer ;
@@ -3032,7 +3032,7 @@ _:c14n1288 rdf:first _:c14n1289 ;
 	rdf:rest rdf:nil .
 _:c14n1289 xsd:minInclusive 0 .
 _:c14n129 a owl:Restriction ;
-	owl:allValuesFrom _:c14n1402 ;
+	owl:allValuesFrom _:c14n1400 ;
 	owl:onProperty nist_nvd:value .
 _:c14n1290 rdf:first _:c14n1291 ;
 	rdf:rest rdf:nil .
@@ -3294,44 +3294,44 @@ _:c14n1396 rdf:first _:c14n96 ;
 _:c14n1397 a rdfs:Datatype ;
 	owl:onDatatype xsd:string ;
 	owl:withRestrictions _:c14n1398 .
-_:c14n1398 rdf:first _:c14n148 ;
+_:c14n1398 rdf:first _:c14n1399 ;
 	rdf:rest rdf:nil .
-_:c14n1399 a rdfs:Datatype ;
-	owl:onDatatype xsd:string ;
-	owl:withRestrictions _:c14n1400 .
+_:c14n1399 xsd:pattern "^[\\s\\S]{1,2048}$" .
 _:c14n14 a owl:Restriction ;
 	owl:allValuesFrom nist_nvd:CvssV4UserInteraction ;
 	owl:onProperty <https://w3id.org/lmodel/cve/userInteraction> .
 _:c14n140 rdf:first nist_nvd:CvssV4Recovery\#NOT_DEFINED ;
 	rdf:rest rdf:nil .
-_:c14n1400 rdf:first _:c14n1401 ;
+_:c14n1400 a rdfs:Datatype ;
+	owl:onDatatype xsd:string ;
+	owl:withRestrictions _:c14n1401 .
+_:c14n1401 rdf:first _:c14n359 ;
 	rdf:rest rdf:nil .
-_:c14n1401 xsd:pattern "^[\\s\\S]{1,2048}$" .
 _:c14n1402 a rdfs:Datatype ;
 	owl:onDatatype xsd:string ;
 	owl:withRestrictions _:c14n1403 .
-_:c14n1403 rdf:first _:c14n359 ;
+_:c14n1403 rdf:first _:c14n40 ;
 	rdf:rest rdf:nil .
 _:c14n1404 a rdfs:Datatype ;
 	owl:onDatatype xsd:string ;
 	owl:withRestrictions _:c14n1405 .
-_:c14n1405 rdf:first _:c14n40 ;
+_:c14n1405 rdf:first _:c14n1406 ;
 	rdf:rest rdf:nil .
-_:c14n1406 a rdfs:Datatype ;
+_:c14n1406 xsd:pattern "^[\\s\\S]{1,1024}$" .
+_:c14n1407 a rdfs:Datatype ;
 	owl:onDatatype xsd:string ;
-	owl:withRestrictions _:c14n1407 .
-_:c14n1407 rdf:first _:c14n1408 ;
+	owl:withRestrictions _:c14n1408 .
+_:c14n1408 rdf:first _:c14n1409 ;
 	rdf:rest rdf:nil .
-_:c14n1408 xsd:pattern "^[\\s\\S]{1,1024}$" .
-_:c14n1409 a rdfs:Datatype ;
-	owl:onDatatype xsd:string ;
-	owl:withRestrictions _:c14n1410 .
+_:c14n1409 xsd:pattern "^[\\s\\S]{1,2048}$" .
 _:c14n141 a owl:Restriction ;
 	owl:allValuesFrom nist_nvd:CvssV3Scope ;
 	owl:onProperty <https://w3id.org/lmodel/cve/scope> .
-_:c14n1410 rdf:first _:c14n1411 ;
+_:c14n1410 a rdfs:Datatype ;
+	owl:onDatatype xsd:string ;
+	owl:withRestrictions _:c14n1411 .
+_:c14n1411 rdf:first _:c14n147 ;
 	rdf:rest rdf:nil .
-_:c14n1411 xsd:pattern "^[\\s\\S]{1,2048}$" .
 _:c14n1412 a rdfs:Datatype ;
 	owl:onDatatype xsd:string ;
 	owl:withRestrictions _:c14n1413 .
@@ -3363,10 +3363,10 @@ _:c14n145 a owl:Restriction ;
 _:c14n146 a owl:Restriction ;
 	owl:minCardinality 0 ;
 	owl:onProperty <https://w3id.org/lmodel/cve/temporalSeverity> .
-_:c14n147 a owl:Restriction ;
+_:c14n147 xsd:pattern "^([A-Za-z][A-Za-z0-9+.-]+):(\\/\\/([^@]+@)?([A-Za-z0-9.\\-_~]+)(:\\d+)?)?((?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\\x27\\[\\]()*+,;=:@])+(?:\\/(?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\\x27\\[\\]()*+,;=:@])*)*|(?:\\/(?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\\x27()*+,;=:@])+)*)?(\\?(?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\\x27\\[\\]()*+,;=:@]|[/?])*)?(\\#(?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\\x27\\[\\]()*+,;=:@]|[/?])*)?$" .
+_:c14n148 a owl:Restriction ;
 	owl:maxCardinality 1 ;
 	owl:onProperty nist_nvd:userInteractionRequired .
-_:c14n148 xsd:pattern "^([A-Za-z][A-Za-z0-9+.-]+):(\\/\\/([^@]+@)?([A-Za-z0-9.\\-_~]+)(:\\d+)?)?((?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\\x27\\[\\]()*+,;=:@])+(?:\\/(?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\\x27\\[\\]()*+,;=:@])*)*|(?:\\/(?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\\x27()*+,;=:@])+)*)?(\\?(?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\\x27\\[\\]()*+,;=:@]|[/?])*)?(\\#(?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\\x27\\[\\]()*+,;=:@]|[/?])*)?$" .
 _:c14n149 rdf:first nist_nvd:CvssV3UserInteraction\#REQUIRED ;
 	rdf:rest rdf:nil .
 _:c14n15 rdf:first nist_nvd:CvssPrivilegesRequired\#HIGH ;
@@ -3709,7 +3709,7 @@ _:c14n265 rdf:first nist_nvd:NvdVersionStatus\#affected ;
 _:c14n266 rdf:first nist_nvd:CvssV2CollateralDamagePotential\#NONE ;
 	rdf:rest _:c14n576 .
 _:c14n267 a owl:Restriction ;
-	owl:allValuesFrom _:c14n1406 ;
+	owl:allValuesFrom _:c14n1404 ;
 	owl:onProperty <https://w3id.org/lmodel/cve/version> .
 _:c14n268 a owl:Restriction ;
 	owl:allValuesFrom xsd:string ;
@@ -4536,7 +4536,7 @@ _:c14n531 a owl:Restriction ;
 	owl:maxCardinality 1 ;
 	owl:onProperty nist_nvd:matchString .
 _:c14n532 a owl:Restriction ;
-	owl:allValuesFrom _:c14n1399 ;
+	owl:allValuesFrom _:c14n1397 ;
 	owl:onProperty nist_nvd:repo .
 _:c14n533 a owl:Restriction ;
 	owl:minCardinality 0 ;
@@ -5414,7 +5414,7 @@ _:c14n820 a owl:Restriction ;
 	owl:maxCardinality 1 ;
 	owl:onProperty <https://w3id.org/lmodel/cve/attackVector> .
 _:c14n821 a owl:Restriction ;
-	owl:allValuesFrom _:c14n1409 ;
+	owl:allValuesFrom _:c14n1407 ;
 	owl:onProperty nist_nvd:packageName .
 _:c14n822 a owl:Restriction ;
 	owl:allValuesFrom nist_nvd:CvssV3ReportConfidence ;
@@ -5907,7 +5907,7 @@ _:c14n981 a owl:Restriction ;
 	owl:allValuesFrom nist_nvd:NvdSsvcData ;
 	owl:onProperty nist_nvd:ssvcData .
 _:c14n982 a owl:Restriction ;
-	owl:allValuesFrom _:c14n1397 ;
+	owl:allValuesFrom _:c14n1410 ;
 	owl:onProperty nist_nvd:ref .
 _:c14n983 a owl:Restriction ;
 	owl:allValuesFrom nist_nvd:CvssRequirement ;

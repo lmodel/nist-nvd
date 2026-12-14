@@ -7,7 +7,7 @@ The National Vulnerability Database (NVD) republishes each CVE record with its o
 | Module | Renders | Edition |
 | --- | --- | --- |
 | `nvd_cve` | the vulnerability response, which NVD's data feeds share, with its CVSS wrappers, SSVC decisions and affected products | 2.2.4 |
-| `nvd_cpe` | the product response | 2.0 |
+| `nvd_cpe` | the product response | 2.0.1 |
 | `nvd_cpematch` | the match-string response | 2.0 |
 | `nvd_history` | the change-history response | 2.0.1 |
 | `nvd_core` | the fields of a page and the keys several responses share | |

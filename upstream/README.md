@@ -1,11 +1,11 @@
 # NIST's JSON schemas
 
-This folder holds the JSON schemas of the National Vulnerability Database (NVD) API 2.0, as NIST publishes them under `https://csrc.nist.gov/schema/nvd/api/2.0/`, read on 2026-11-03. Every file is unchanged but one.
+This folder holds the JSON schemas of the National Vulnerability Database (NVD) API 2.0, as NIST publishes them under `https://csrc.nist.gov/schema/nvd/api/2.0/`, read on 2026-11-03, and `cpe_api_json_2.0.schema` on 2026-12-14. Every file is unchanged but one.
 
 | File | What it defines | Edition its title names |
 | --- | --- | --- |
 | `cve_api_json_2.0.schema` | The vulnerability response and its items | 2.2.4 |
-| `cpe_api_json_2.0.schema` | The product response | 2.0 |
+| `cpe_api_json_2.0.schema` | The product response | 2.0.1 |
 | `cpematch_api_json_2.0.schema` | The match-string response | 2.0 |
 | `cve_history_api_json_2.0.schema` | The change-history response | 2.0.1 |
 | `cve_affected_1.0.json` | An affected product, which the vulnerability response references | 1.0, in its address |

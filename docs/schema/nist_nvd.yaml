@@ -9,8 +9,8 @@ description: 'A LinkML model of the JSON responses of the NVD API 2.0, from the 
 title: National Vulnerability Database (NVD)
 comments:
 - 'The version is the edition of NVD''s vulnerability schema, as its title names it.
-  Each module''s header carries the edition of its own schema: 2.0 for the product
-  and match-string responses, and 2.0.1 for the change history. scripts/check_upstream_release.py
+  Each module''s header carries the edition of its own schema: 2.0.1 for the product
+  response and the change history, and 2.0 for the match-string response. scripts/check_upstream_release.py
   compares each file''s SHA-256 with its pin, since NIST changes them in place with
   no release.'
 - NVD has four kinds of response and no document that holds them, so each response
@@ -3469,7 +3469,7 @@ slots:
     - NvdCpeReference
     range: string
     required: true
-    pattern: ^([A-Za-z][A-Za-z0-9+.-]+):(\/\/([^@]+@)?([A-Za-z0-9.\-_~]+)(:\d+)?)?((?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@])+(?:\/(?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@])*)*|(?:\/(?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\x27()*+,;=:@])+)*)?(\?(?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@]|[/?])*)?(\#(?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@]|[/?])*)?$
+    pattern: ^([A-Za-z][A-Za-z0-9+.-]+):(\/\/([^@]+@)?([A-Za-z0-9.\-_~]+)(:\d+)?)?((?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@])+(?:\/(?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@])*)*|(?:\/(?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\x27()*+,;=:@])+)*)?(\?(?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@]|[/?])*)?(\#(?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@]|[/?])*)?$
   nvdCpeMatchResponse__matchStrings:
     name: nvdCpeMatchResponse__matchStrings
     description: The match strings on this page.
@@ -7678,7 +7678,7 @@ classes:
         - NVD's own pattern, with its single quote written as \x27, which means the
           same. gen-python cuts a raw string at a single quote.
         required: true
-        pattern: ^([A-Za-z][A-Za-z0-9+.-]+):(\/\/([^@]+@)?([A-Za-z0-9.\-_~]+)(:\d+)?)?((?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@])+(?:\/(?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@])*)*|(?:\/(?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\x27()*+,;=:@])+)*)?(\?(?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@]|[/?])*)?(\#(?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@]|[/?])*)?$
+        pattern: ^([A-Za-z][A-Za-z0-9+.-]+):(\/\/([^@]+@)?([A-Za-z0-9.\-_~]+)(:\d+)?)?((?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@])+(?:\/(?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@])*)*|(?:\/(?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\x27()*+,;=:@])+)*)?(\?(?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@]|[/?])*)?(\#(?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@]|[/?])*)?$
     class_uri: nist_nvd:NvdCpeReference
   NvdCpeNameLink:
     name: NvdCpeNameLink
@@ -8736,6 +8736,6 @@ classes:
     class_uri: cve:CvssV40
 metamodel_version: 1.12.0
 source_file: nist_nvd.yaml
-source_file_date: '2026-12-09T21:44:14'
-source_file_size: 1630
+source_file_date: '2026-12-14T23:26:45'
+source_file_size: 1642
 

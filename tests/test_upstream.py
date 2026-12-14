@@ -38,7 +38,7 @@ VIEW = SchemaView(str(SCHEMA_DIR / "nist_nvd.yaml"))
 MODULES = {
     "nist_nvd.yaml": ("cve_api_json_2.0.schema", "2.2.4"),
     "nvd_cve.yaml": ("cve_api_json_2.0.schema", "2.2.4"),
-    "nvd_cpe.yaml": ("cpe_api_json_2.0.schema", "2.0"),
+    "nvd_cpe.yaml": ("cpe_api_json_2.0.schema", "2.0.1"),
     "nvd_cpematch.yaml": ("cpematch_api_json_2.0.schema", "2.0"),
     "nvd_history.yaml": ("cve_history_api_json_2.0.schema", "2.0.1"),
 }
