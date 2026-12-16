@@ -6,6 +6,8 @@ The `v0.0.0` tag is a baseline, not a release: it marks where versioning starts 
 
 ## [Unreleased]
 
+## [0.2.5] - 2026-12-16
+
 ### Fixed
 
 - **The upstream watch asks NIST again after a 503 or 429, 30 and then 60 seconds later, before it reports that a check could not run.**
