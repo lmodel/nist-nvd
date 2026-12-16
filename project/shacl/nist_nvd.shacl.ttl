@@ -13,49 +13,49 @@ linkml:Any a sh:NodeShape ;
 	rdfs:comment "The base score and base severity of a CVSS version with severity bands, and the bands that tie one to the other." ;
 	sh:closed false ;
 	sh:ignoredProperties _:c14n377 ;
-	sh:property _:c14n221 , _:c14n257 ;
+	sh:property _:c14n221 , _:c14n258 ;
 	sh:targetClass <https://w3id.org/lmodel/cve/CvssSeverityBandsMixin> .
 <https://w3id.org/lmodel/cve/CvssV20> a sh:NodeShape ;
 	rdfs:comment "A score under CVSS version 2.0, which has no severity bands." ;
 	sh:closed true ;
 	sh:ignoredProperties _:c14n397 ;
-	sh:property _:c14n123 , _:c14n128 , _:c14n129 , _:c14n132 , _:c14n138 , _:c14n15 , _:c14n157 , _:c14n188 , _:c14n266 , _:c14n289 , _:c14n30 , _:c14n323 , _:c14n325 , _:c14n371 , _:c14n388 , _:c14n405 , _:c14n58 , _:c14n61 , _:c14n66 ;
+	sh:property _:c14n123 , _:c14n128 , _:c14n129 , _:c14n132 , _:c14n138 , _:c14n15 , _:c14n157 , _:c14n188 , _:c14n267 , _:c14n290 , _:c14n30 , _:c14n323 , _:c14n325 , _:c14n371 , _:c14n388 , _:c14n405 , _:c14n58 , _:c14n61 , _:c14n66 ;
 	sh:targetClass <https://w3id.org/lmodel/cve/CvssV20> .
 <https://w3id.org/lmodel/cve/CvssV30> a sh:NodeShape ;
 	rdfs:comment "A score under CVSS version 3.0." ;
 	sh:closed true ;
 	sh:ignoredProperties _:c14n393 ;
-	sh:property _:c14n101 , _:c14n116 , _:c14n121 , _:c14n127 , _:c14n135 , _:c14n140 , _:c14n146 , _:c14n17 , _:c14n2 , _:c14n200 , _:c14n251 , _:c14n26 , _:c14n273 , _:c14n293 , _:c14n314 , _:c14n35 , _:c14n359 , _:c14n375 , _:c14n382 , _:c14n389 , _:c14n400 , _:c14n403 , _:c14n408 , _:c14n412 , _:c14n53 , _:c14n6 , _:c14n68 , _:c14n8 , _:c14n84 , _:c14n9 ;
+	sh:property _:c14n101 , _:c14n116 , _:c14n121 , _:c14n127 , _:c14n135 , _:c14n140 , _:c14n146 , _:c14n17 , _:c14n2 , _:c14n200 , _:c14n252 , _:c14n26 , _:c14n274 , _:c14n294 , _:c14n314 , _:c14n35 , _:c14n359 , _:c14n375 , _:c14n382 , _:c14n389 , _:c14n400 , _:c14n403 , _:c14n408 , _:c14n412 , _:c14n53 , _:c14n6 , _:c14n68 , _:c14n8 , _:c14n84 , _:c14n9 ;
 	sh:targetClass <https://w3id.org/lmodel/cve/CvssV30> .
 <https://w3id.org/lmodel/cve/CvssV31> a sh:NodeShape ;
 	rdfs:comment "A score under CVSS version 3.1." ;
 	sh:closed true ;
 	sh:ignoredProperties _:c14n236 ;
-	sh:property _:c14n10 , _:c14n102 , _:c14n139 , _:c14n165 , _:c14n190 , _:c14n194 , _:c14n20 , _:c14n225 , _:c14n230 , _:c14n233 , _:c14n238 , _:c14n252 , _:c14n254 , _:c14n276 , _:c14n3 , _:c14n301 , _:c14n308 , _:c14n317 , _:c14n329 , _:c14n336 , _:c14n345 , _:c14n350 , _:c14n362 , _:c14n365 , _:c14n392 , _:c14n48 , _:c14n50 , _:c14n64 , _:c14n77 , _:c14n80 ;
+	sh:property _:c14n10 , _:c14n102 , _:c14n139 , _:c14n165 , _:c14n190 , _:c14n194 , _:c14n20 , _:c14n225 , _:c14n230 , _:c14n233 , _:c14n238 , _:c14n253 , _:c14n255 , _:c14n277 , _:c14n3 , _:c14n301 , _:c14n308 , _:c14n317 , _:c14n329 , _:c14n336 , _:c14n345 , _:c14n350 , _:c14n362 , _:c14n365 , _:c14n392 , _:c14n48 , _:c14n50 , _:c14n64 , _:c14n77 , _:c14n80 ;
 	sh:targetClass <https://w3id.org/lmodel/cve/CvssV31> .
 <https://w3id.org/lmodel/cve/CvssV40> a sh:NodeShape ;
 	rdfs:comment "A score under CVSS version 4.0." ;
 	sh:closed true ;
 	sh:ignoredProperties _:c14n7 ;
-	sh:property _:c14n103 , _:c14n118 , _:c14n142 , _:c14n143 , _:c14n149 , _:c14n167 , _:c14n172 , _:c14n178 , _:c14n184 , _:c14n195 , _:c14n198 , _:c14n205 , _:c14n207 , _:c14n217 , _:c14n218 , _:c14n226 , _:c14n253 , _:c14n283 , _:c14n307 , _:c14n313 , _:c14n333 , _:c14n338 , _:c14n353 , _:c14n361 , _:c14n363 , _:c14n364 , _:c14n376 , _:c14n378 , _:c14n401 , _:c14n45 , _:c14n46 , _:c14n52 , _:c14n65 , _:c14n81 , _:c14n92 , _:c14n97 ;
+	sh:property _:c14n103 , _:c14n118 , _:c14n142 , _:c14n143 , _:c14n149 , _:c14n167 , _:c14n172 , _:c14n178 , _:c14n184 , _:c14n195 , _:c14n198 , _:c14n205 , _:c14n207 , _:c14n217 , _:c14n218 , _:c14n226 , _:c14n254 , _:c14n284 , _:c14n307 , _:c14n313 , _:c14n333 , _:c14n338 , _:c14n353 , _:c14n361 , _:c14n363 , _:c14n364 , _:c14n376 , _:c14n378 , _:c14n401 , _:c14n45 , _:c14n46 , _:c14n52 , _:c14n65 , _:c14n81 , _:c14n92 , _:c14n97 ;
 	sh:targetClass <https://w3id.org/lmodel/cve/CvssV40> .
 nist_nvd:NvdAffected a sh:NodeShape ;
 	rdfs:comment "The products that one source says the vulnerability affects." ;
 	sh:closed true ;
-	sh:ignoredProperties _:c14n292 ;
+	sh:ignoredProperties _:c14n293 ;
 	sh:property _:c14n72 , _:c14n85 ;
 	sh:targetClass nist_nvd:NvdAffected .
 nist_nvd:NvdAffectedProduct a sh:NodeShape ;
 	rdfs:comment "A product and which of its versions have the vulnerability." ;
 	sh:closed true ;
 	sh:ignoredProperties _:c14n208 ;
-	sh:property _:c14n108 , _:c14n114 , _:c14n150 , _:c14n210 , _:c14n265 , _:c14n302 , _:c14n310 , _:c14n316 , _:c14n318 , _:c14n385 , _:c14n390 , _:c14n404 , _:c14n57 ;
+	sh:property _:c14n108 , _:c14n114 , _:c14n150 , _:c14n210 , _:c14n266 , _:c14n302 , _:c14n310 , _:c14n316 , _:c14n318 , _:c14n385 , _:c14n390 , _:c14n404 , _:c14n57 ;
 	sh:targetClass nist_nvd:NvdAffectedProduct .
 nist_nvd:NvdAffectedVersion a sh:NodeShape ;
 	rdfs:comment "The status of one version of a product, or of a range of its versions." ;
 	sh:closed true ;
 	sh:ignoredProperties _:c14n169 ;
-	sh:property _:c14n160 , _:c14n232 , _:c14n263 , _:c14n352 , _:c14n399 , _:c14n407 ;
+	sh:property _:c14n160 , _:c14n232 , _:c14n264 , _:c14n352 , _:c14n399 , _:c14n407 ;
 	sh:targetClass nist_nvd:NvdAffectedVersion .
 nist_nvd:NvdChange a sh:NodeShape ;
 	rdfs:comment "One change to a vulnerability's record at NVD." ;
@@ -89,14 +89,14 @@ nist_nvd:NvdConfiguration a sh:NodeShape ;
 nist_nvd:NvdConfigurationNode a sh:NodeShape ;
 	rdfs:comment "One part of a configuration statement, as a set of CPE matches." ;
 	sh:closed true ;
-	sh:ignoredProperties _:c14n269 ;
-	sh:property _:c14n264 , _:c14n306 , _:c14n312 ;
+	sh:ignoredProperties _:c14n270 ;
+	sh:property _:c14n265 , _:c14n306 , _:c14n312 ;
 	sh:targetClass nist_nvd:NvdConfigurationNode .
 nist_nvd:NvdCpe a sh:NodeShape ;
 	rdfs:comment "A CPE name as NVD holds it, with its UUID." ;
 	sh:closed true ;
 	sh:ignoredProperties _:c14n179 ;
-	sh:property _:c14n223 , _:c14n234 , _:c14n255 , _:c14n291 , _:c14n297 , _:c14n387 , _:c14n395 , _:c14n62 , _:c14n70 ;
+	sh:property _:c14n223 , _:c14n234 , _:c14n256 , _:c14n292 , _:c14n297 , _:c14n387 , _:c14n395 , _:c14n62 , _:c14n70 ;
 	sh:targetClass nist_nvd:NvdCpe .
 nist_nvd:NvdCpeItem a sh:NodeShape ;
 	rdfs:comment "One entry of a product response, which only wraps the CPE name." ;
@@ -108,7 +108,7 @@ nist_nvd:NvdCpeMatch a sh:NodeShape ;
 	rdfs:comment "A CPE match string or range, and whether what it matches is vulnerable." ;
 	sh:closed true ;
 	sh:ignoredProperties _:c14n245 ;
-	sh:property _:c14n13 , _:c14n204 , _:c14n258 , _:c14n334 , _:c14n367 , _:c14n54 , _:c14n94 ;
+	sh:property _:c14n13 , _:c14n204 , _:c14n259 , _:c14n334 , _:c14n367 , _:c14n54 , _:c14n94 ;
 	sh:targetClass nist_nvd:NvdCpeMatch .
 nist_nvd:NvdCpeMatchResponse a sh:NodeShape ;
 	rdfs:comment "A page of the match-string API's results." ;
@@ -126,7 +126,7 @@ nist_nvd:NvdCpeReference a sh:NodeShape ;
 	rdfs:comment "A page about a product, and what kind of page it is." ;
 	sh:closed true ;
 	sh:ignoredProperties _:c14n71 ;
-	sh:property _:c14n296 , _:c14n76 ;
+	sh:property _:c14n246 , _:c14n76 ;
 	sh:targetClass nist_nvd:NvdCpeReference .
 nist_nvd:NvdCpeResponse a sh:NodeShape ;
 	rdfs:comment "A page of the product API's results." ;
@@ -138,19 +138,19 @@ nist_nvd:NvdCpeTitle a sh:NodeShape ;
 	rdfs:comment "A product's title in one language." ;
 	sh:closed true ;
 	sh:ignoredProperties _:c14n40 ;
-	sh:property _:c14n275 , _:c14n344 ;
+	sh:property _:c14n276 , _:c14n344 ;
 	sh:targetClass nist_nvd:NvdCpeTitle .
 nist_nvd:NvdCve a sh:NodeShape ;
 	rdfs:comment "A vulnerability as NVD holds it, under its CVE identifier." ;
 	sh:closed true ;
 	sh:ignoredProperties _:c14n158 ;
-	sh:property _:c14n159 , _:c14n16 , _:c14n162 , _:c14n189 , _:c14n201 , _:c14n246 , _:c14n256 , _:c14n270 , _:c14n274 , _:c14n287 , _:c14n295 , _:c14n322 , _:c14n324 , _:c14n346 , _:c14n383 , _:c14n398 , _:c14n410 , _:c14n42 , _:c14n44 , _:c14n83 ;
+	sh:property _:c14n159 , _:c14n16 , _:c14n162 , _:c14n189 , _:c14n201 , _:c14n247 , _:c14n257 , _:c14n271 , _:c14n275 , _:c14n288 , _:c14n296 , _:c14n322 , _:c14n324 , _:c14n346 , _:c14n383 , _:c14n398 , _:c14n410 , _:c14n42 , _:c14n44 , _:c14n83 ;
 	sh:targetClass nist_nvd:NvdCve .
 nist_nvd:NvdCveResponse a sh:NodeShape ;
 	rdfs:comment "A page of the vulnerability API's results, or a whole data feed." ;
 	sh:closed true ;
 	sh:ignoredProperties _:c14n0 ;
-	sh:property _:c14n109 , _:c14n155 , _:c14n224 , _:c14n240 , _:c14n243 , _:c14n268 , _:c14n63 ;
+	sh:property _:c14n109 , _:c14n155 , _:c14n224 , _:c14n240 , _:c14n243 , _:c14n269 , _:c14n63 ;
 	sh:targetClass nist_nvd:NvdCveResponse .
 nist_nvd:NvdCveTag a sh:NodeShape ;
 	rdfs:comment "The labels that one source puts on a record." ;
@@ -161,25 +161,25 @@ nist_nvd:NvdCveTag a sh:NodeShape ;
 nist_nvd:NvdCvssMetricV2 a sh:NodeShape ;
 	rdfs:comment "A CVSS 2.0 score, who gave it, and NVD's figures beside it." ;
 	sh:closed true ;
-	sh:ignoredProperties _:c14n278 ;
-	sh:property _:c14n164 , _:c14n192 , _:c14n193 , _:c14n212 , _:c14n216 , _:c14n249 , _:c14n282 , _:c14n29 , _:c14n319 , _:c14n339 , _:c14n342 ;
+	sh:ignoredProperties _:c14n279 ;
+	sh:property _:c14n164 , _:c14n192 , _:c14n193 , _:c14n212 , _:c14n216 , _:c14n250 , _:c14n283 , _:c14n29 , _:c14n319 , _:c14n339 , _:c14n342 ;
 	sh:targetClass nist_nvd:NvdCvssMetricV2 .
 nist_nvd:NvdCvssMetricV30 a sh:NodeShape ;
 	rdfs:comment "A CVSS 3.0 score, who gave it, and its subscores." ;
 	sh:closed true ;
 	sh:ignoredProperties _:c14n185 ;
-	sh:property _:c14n137 , _:c14n170 , _:c14n285 , _:c14n300 , _:c14n347 ;
+	sh:property _:c14n137 , _:c14n170 , _:c14n286 , _:c14n300 , _:c14n347 ;
 	sh:targetClass nist_nvd:NvdCvssMetricV30 .
 nist_nvd:NvdCvssMetricV31 a sh:NodeShape ;
 	rdfs:comment "A CVSS 3.1 score, who gave it, and its subscores." ;
 	sh:closed true ;
-	sh:ignoredProperties _:c14n261 ;
+	sh:ignoredProperties _:c14n262 ;
 	sh:property _:c14n141 , _:c14n186 , _:c14n341 , _:c14n358 , _:c14n95 ;
 	sh:targetClass nist_nvd:NvdCvssMetricV31 .
 nist_nvd:NvdCvssMetricV40 a sh:NodeShape ;
 	rdfs:comment "A CVSS 4.0 score and who gave it." ;
 	sh:closed true ;
-	sh:ignoredProperties _:c14n281 ;
+	sh:ignoredProperties _:c14n282 ;
 	sh:property _:c14n144 , _:c14n366 , _:c14n370 ;
 	sh:targetClass nist_nvd:NvdCvssMetricV40 .
 nist_nvd:NvdHistoryResponse a sh:NodeShape ;
@@ -191,20 +191,20 @@ nist_nvd:NvdHistoryResponse a sh:NodeShape ;
 nist_nvd:NvdLangString a sh:NodeShape ;
 	rdfs:comment "A piece of text and the language it is in." ;
 	sh:closed true ;
-	sh:ignoredProperties _:c14n277 ;
+	sh:ignoredProperties _:c14n278 ;
 	sh:property _:c14n176 , _:c14n60 ;
 	sh:targetClass nist_nvd:NvdLangString .
 nist_nvd:NvdMatchString a sh:NodeShape ;
 	rdfs:comment "A CPE match string or range as NVD holds it, and the CPE names it matches." ;
 	sh:closed true ;
 	sh:ignoredProperties _:c14n299 ;
-	sh:property _:c14n113 , _:c14n12 , _:c14n152 , _:c14n227 , _:c14n228 , _:c14n235 , _:c14n27 , _:c14n272 , _:c14n321 , _:c14n374 , _:c14n415 ;
+	sh:property _:c14n113 , _:c14n12 , _:c14n152 , _:c14n227 , _:c14n228 , _:c14n235 , _:c14n27 , _:c14n273 , _:c14n321 , _:c14n374 , _:c14n415 ;
 	sh:targetClass nist_nvd:NvdMatchString .
 nist_nvd:NvdMatchStringItem a sh:NodeShape ;
 	rdfs:comment "One entry of a match-string response, which only wraps the match string." ;
 	sh:closed true ;
 	sh:ignoredProperties _:c14n315 ;
-	sh:property _:c14n294 ;
+	sh:property _:c14n295 ;
 	sh:targetClass nist_nvd:NvdMatchStringItem .
 nist_nvd:NvdMatchedCpe a sh:NodeShape ;
 	rdfs:comment "A CPE name that a match string matches." ;
@@ -221,7 +221,7 @@ nist_nvd:NvdMetrics a sh:NodeShape ;
 nist_nvd:NvdProgramRoutine a sh:NodeShape ;
 	rdfs:comment "One affected source code routine." ;
 	sh:closed true ;
-	sh:ignoredProperties _:c14n280 ;
+	sh:ignoredProperties _:c14n281 ;
 	sh:property _:c14n98 ;
 	sh:targetClass nist_nvd:NvdProgramRoutine .
 nist_nvd:NvdReference a sh:NodeShape ;
@@ -240,7 +240,7 @@ nist_nvd:NvdSsvcData a sh:NodeShape ;
 	rdfs:comment "One SSVC decision, as the answers chosen on the way through a decision tree." ;
 	sh:closed true ;
 	sh:ignoredProperties _:c14n126 ;
-	sh:property _:c14n130 , _:c14n133 , _:c14n136 , _:c14n214 , _:c14n247 , _:c14n260 , _:c14n31 , _:c14n369 , _:c14n69 ;
+	sh:property _:c14n130 , _:c14n133 , _:c14n136 , _:c14n214 , _:c14n248 , _:c14n261 , _:c14n31 , _:c14n369 , _:c14n69 ;
 	sh:targetClass nist_nvd:NvdSsvcData .
 nist_nvd:NvdSsvcMetricV203 a sh:NodeShape ;
 	rdfs:comment "A Stakeholder-Specific Vulnerability Categorization (SSVC) decision and who made it." ;
@@ -252,18 +252,18 @@ nist_nvd:NvdSsvcOption a sh:NodeShape ;
 	rdfs:comment "One answer on the way through a decision tree, keyed by its decision point." ;
 	sh:closed true ;
 	sh:ignoredProperties _:c14n161 ;
-	sh:property _:c14n248 , _:c14n331 , _:c14n349 ;
+	sh:property _:c14n249 , _:c14n331 , _:c14n349 ;
 	sh:targetClass nist_nvd:NvdSsvcOption .
 nist_nvd:NvdVendorComment a sh:NodeShape ;
 	rdfs:comment "What a product's vendor has said about a vulnerability." ;
 	sh:closed true ;
 	sh:ignoredProperties _:c14n413 ;
-	sh:property _:c14n211 , _:c14n288 , _:c14n298 ;
+	sh:property _:c14n211 , _:c14n289 , _:c14n298 ;
 	sh:targetClass nist_nvd:NvdVendorComment .
 nist_nvd:NvdVersionChange a sh:NodeShape ;
 	rdfs:comment "A point within a range of versions where the status changes." ;
 	sh:closed true ;
-	sh:ignoredProperties _:c14n262 ;
+	sh:ignoredProperties _:c14n263 ;
 	sh:property _:c14n196 , _:c14n340 ;
 	sh:targetClass nist_nvd:NvdVersionChange .
 nist_nvd:NvdVulnerability a sh:NodeShape ;
@@ -463,7 +463,7 @@ _:c14n130 sh:datatype xsd:string ;
 _:c14n131 rdf:first "MODERATE" ;
 	rdf:rest _:c14n783 .
 _:c14n132 sh:description "How much information an attack could expose." ;
-	sh:in _:c14n601 ;
+	sh:in _:c14n598 ;
 	sh:maxCount 1 ;
 	sh:order 3 ;
 	sh:path <https://w3id.org/lmodel/cve/confidentialityImpact> .
@@ -500,7 +500,7 @@ _:c14n138 sh:description "How much of the scorer's environment is exposed to the
 	sh:order 18 ;
 	sh:path <https://w3id.org/lmodel/cve/targetDistribution> .
 _:c14n139 sh:description "The integrity impact as the scorer's own environment changes it." ;
-	sh:in _:c14n651 ;
+	sh:in _:c14n655 ;
 	sh:maxCount 1 ;
 	sh:order 24 ;
 	sh:path <https://w3id.org/lmodel/cve/modifiedIntegrityImpact> .
@@ -551,7 +551,7 @@ _:c14n148 sh:class nist_nvd:NvdCvssMetricV40 ;
 	sh:order 0 ;
 	sh:path nist_nvd:cvssMetricV40 .
 _:c14n149 sh:description "What level of access an attacker needs before using the flaw." ;
-	sh:in _:c14n498 ;
+	sh:in _:c14n501 ;
 	sh:maxCount 1 ;
 	sh:order 4 ;
 	sh:path <https://w3id.org/lmodel/cve/privilegesRequired> .
@@ -593,7 +593,7 @@ _:c14n155 sh:datatype xsd:integer ;
 _:c14n156 rdf:first "Vendor Advisory" ;
 	rdf:rest rdf:nil .
 _:c14n157 sh:description "How hard the flaw is to use once the attacker can reach it." ;
-	sh:in _:c14n501 ;
+	sh:in _:c14n504 ;
 	sh:maxCount 1 ;
 	sh:order 14 ;
 	sh:path <https://w3id.org/lmodel/cve/accessComplexity> .
@@ -626,7 +626,7 @@ _:c14n162 sh:datatype xsd:string ;
 	sh:order 8 ;
 	sh:path nist_nvd:evaluatorImpact .
 _:c14n163 rdf:first "Release Notes" ;
-	rdf:rest _:c14n267 .
+	rdf:rest _:c14n268 .
 _:c14n164 sh:class <https://w3id.org/lmodel/cve/CvssV20> ;
 	sh:description "The CVSS score itself, in FIRST's form for its version." ;
 	sh:maxCount 1 ;
@@ -671,7 +671,7 @@ _:c14n170 sh:class <https://w3id.org/lmodel/cve/CvssV30> ;
 _:c14n171 rdf:first "Change Log" ;
 	rdf:rest _:c14n793 .
 _:c14n172 sh:description "How much an attack could disrupt other, connected systems." ;
-	sh:in _:c14n589 ;
+	sh:in _:c14n586 ;
 	sh:maxCount 1 ;
 	sh:order 19 ;
 	sh:path <https://w3id.org/lmodel/cve/subAvailabilityImpact> .
@@ -696,7 +696,7 @@ _:c14n177 sh:datatype xsd:string ;
 	sh:path nist_nvd:sourceIdentifier .
 _:c14n178 sh:defaultValue "NOT_DEFINED" ;
 	sh:description "The integrity impact on the vulnerable system, in the scorer's environment." ;
-	sh:in _:c14n647 ;
+	sh:in _:c14n651 ;
 	sh:maxCount 1 ;
 	sh:order 23 ;
 	sh:path <https://w3id.org/lmodel/cve/modifiedVulnIntegrityImpact> .
@@ -718,7 +718,7 @@ _:c14n180 sh:datatype xsd:integer ;
 	sh:order 2 ;
 	sh:path nist_nvd:resultsPerPage .
 _:c14n181 rdf:first "DIFFUSE" ;
-	rdf:rest _:c14n250 .
+	rdf:rest _:c14n251 .
 _:c14n182 rdf:first "SINGLE" ;
 	rdf:rest _:c14n615 .
 _:c14n183 sh:datatype xsd:string ;
@@ -753,7 +753,7 @@ _:c14n187 sh:datatype xsd:integer ;
 	sh:order 4 ;
 	sh:path nist_nvd:startIndex .
 _:c14n188 sh:description "How far away an attacker can be when using the flaw, in CVSS 2.0's terms." ;
-	sh:in _:c14n534 ;
+	sh:in _:c14n538 ;
 	sh:maxCount 1 ;
 	sh:order 13 ;
 	sh:path <https://w3id.org/lmodel/cve/accessVector> .
@@ -792,7 +792,7 @@ _:c14n193 sh:datatype xsd:float ;
 	sh:order 4 ;
 	sh:path nist_nvd:impactScore .
 _:c14n194 sh:description "The rating in words for the temporal score." ;
-	sh:in _:c14n479 ;
+	sh:in _:c14n484 ;
 	sh:maxCount 1 ;
 	sh:order 14 ;
 	sh:path <https://w3id.org/lmodel/cve/temporalSeverity> .
@@ -831,7 +831,7 @@ _:c14n199 sh:datatype xsd:dateTime ;
 	sh:path nist_nvd:timestamp ;
 	sh:pattern "^[0-9]{4}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:([0-5][0-9]|60)(\\.[0-9]+)?(Z|[+-][0-9]{2}:[0-9]{2})?$" .
 _:c14n2 sh:description "What level of access an attacker needs before using the flaw." ;
-	sh:in _:c14n508 ;
+	sh:in _:c14n511 ;
 	sh:maxCount 1 ;
 	sh:order 4 ;
 	sh:path <https://w3id.org/lmodel/cve/privilegesRequired> .
@@ -895,7 +895,7 @@ _:c14n209 rdf:first "LOCAL" ;
 	rdf:rest rdf:nil .
 _:c14n21 sh:description "The value before the change." ;
 	sh:maxCount 1 ;
-	sh:or _:c14n624 ;
+	sh:or _:c14n628 ;
 	sh:order 2 ;
 	sh:path nist_nvd:oldValue .
 _:c14n210 sh:datatype xsd:string ;
@@ -942,7 +942,7 @@ _:c14n217 sh:defaultValue "NOT_DEFINED" ;
 	sh:path <https://w3id.org/lmodel/cve/availabilityRequirement> .
 _:c14n218 sh:defaultValue "NOT_DEFINED" ;
 	sh:description "The attack complexity as the scorer's own environment changes it." ;
-	sh:in _:c14n511 ;
+	sh:in _:c14n514 ;
 	sh:maxCount 1 ;
 	sh:order 10 ;
 	sh:path <https://w3id.org/lmodel/cve/modifiedAttackComplexity> .
@@ -1020,7 +1020,7 @@ _:c14n23 sh:datatype xsd:string ;
 	sh:order 1 ;
 	sh:path nist_nvd:source .
 _:c14n230 sh:description "How far away an attacker can be when using the flaw." ;
-	sh:in _:c14n538 ;
+	sh:in _:c14n542 ;
 	sh:maxCount 1 ;
 	sh:order 2 ;
 	sh:path <https://w3id.org/lmodel/cve/attackVector> .
@@ -1102,37 +1102,45 @@ _:c14n244 rdf:first "NO" ;
 	rdf:rest _:c14n79 .
 _:c14n245 rdf:first rdf:type ;
 	rdf:rest rdf:nil .
-_:c14n246 sh:datatype xsd:date ;
+_:c14n246 sh:datatype xsd:string ;
+	sh:description "The page's address." ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path nist_nvd:ref ;
+	sh:pattern "^([A-Za-z][A-Za-z0-9+.-]+):(\\/\\/([^@]+@)?([A-Za-z0-9.\\-_~]+)(:\\d+)?)?((?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\\x27\\[\\]()*+,;=:@])+(?:\\/(?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\\x27\\[\\]()*+,;=:@])*)*|(?:\\/(?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\\x27()*+,;=:@])+)*)?(\\?(?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\\x27\\[\\]()*+,;=:@]|[/?])*)?(\\#(?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\\x27\\[\\]()*+,;=:@]|[/?])*)?$" .
+_:c14n247 sh:datatype xsd:date ;
 	sh:description "The day CISA added this vulnerability to its Known Exploited Vulnerabilities catalog." ;
 	sh:maxCount 1 ;
 	sh:nodeKind sh:Literal ;
 	sh:order 9 ;
 	sh:path nist_nvd:cisaExploitAdd .
-_:c14n247 sh:description "The whole tree this decision came from." ;
+_:c14n248 sh:description "The whole tree this decision came from." ;
 	sh:maxCount 1 ;
 	sh:order 5 ;
 	sh:path nist_nvd:decisionTree .
-_:c14n248 sh:description "How far the vulnerability is known to be exploited, such as none, poc or active." ;
+_:c14n249 sh:description "How far the vulnerability is known to be exploited, such as none, poc or active." ;
 	sh:maxCount 1 ;
-	sh:or _:c14n630 ;
+	sh:or _:c14n616 ;
 	sh:order 0 ;
 	sh:path nist_nvd:exploitation .
-_:c14n249 sh:datatype xsd:boolean ;
+_:c14n25 rdf:first "AUTOMATIC" ;
+	rdf:rest _:c14n287 .
+_:c14n250 sh:datatype xsd:boolean ;
 	sh:description "Whether NVD lacked the information to rate the access complexity." ;
 	sh:maxCount 1 ;
 	sh:nodeKind sh:Literal ;
 	sh:order 6 ;
 	sh:path nist_nvd:acInsufInfo .
-_:c14n25 rdf:first "AUTOMATIC" ;
-	rdf:rest _:c14n286 .
-_:c14n250 rdf:first "CONCENTRATED" ;
-	rdf:rest _:c14n788 .
-_:c14n251 sh:description "How far away an attacker can be when using the flaw." ;
-	sh:in _:c14n542 ;
+_:c14n251 rdf:first "CONCENTRATED" ;
+	rdf:rest _:c14n790 .
+_:c14n252 sh:description "How far away an attacker can be when using the flaw." ;
+	sh:in _:c14n536 ;
 	sh:maxCount 1 ;
 	sh:order 2 ;
 	sh:path <https://w3id.org/lmodel/cve/attackVector> .
-_:c14n252 sh:datatype xsd:string ;
+_:c14n253 sh:datatype xsd:string ;
 	sh:description "A version string. On a score it is the CVSS version; on a product entry, the product's." ;
 	sh:in _:c14n416 ;
 	sh:maxCount 1 ;
@@ -1140,28 +1148,28 @@ _:c14n252 sh:datatype xsd:string ;
 	sh:nodeKind sh:Literal ;
 	sh:order 0 ;
 	sh:path <https://w3id.org/lmodel/cve/version> .
-_:c14n253 sh:defaultValue "NOT_DEFINED" ;
+_:c14n254 sh:defaultValue "NOT_DEFINED" ;
 	sh:description "The confidentiality impact on connected systems, in the scorer's environment." ;
-	sh:in _:c14n655 ;
+	sh:in _:c14n643 ;
 	sh:maxCount 1 ;
 	sh:order 25 ;
 	sh:path <https://w3id.org/lmodel/cve/modifiedSubConfidentialityImpact> .
-_:c14n254 sh:description "The attack complexity as the scorer's own environment changes it." ;
-	sh:in _:c14n520 ;
+_:c14n255 sh:description "The attack complexity as the scorer's own environment changes it." ;
+	sh:in _:c14n498 ;
 	sh:maxCount 1 ;
 	sh:order 19 ;
 	sh:path <https://w3id.org/lmodel/cve/modifiedAttackComplexity> .
-_:c14n255 sh:class nist_nvd:NvdCpeReference ;
+_:c14n256 sh:class nist_nvd:NvdCpeReference ;
 	sh:description "Pages about the product." ;
 	sh:nodeKind sh:BlankNodeOrIRI ;
 	sh:order 6 ;
 	sh:path nist_nvd:refs .
-_:c14n256 sh:class nist_nvd:NvdAffected ;
+_:c14n257 sh:class nist_nvd:NvdAffected ;
 	sh:description "The affected products, by the source that names them." ;
 	sh:nodeKind sh:BlankNodeOrIRI ;
 	sh:order 16 ;
 	sh:path nist_nvd:affected .
-_:c14n257 sh:datatype xsd:float ;
+_:c14n258 sh:datatype xsd:float ;
 	sh:description "The score from 0 to 10 for what is inherent in the flaw." ;
 	sh:maxCount 1 ;
 	sh:maxInclusive 10 ;
@@ -1170,138 +1178,138 @@ _:c14n257 sh:datatype xsd:float ;
 	sh:nodeKind sh:Literal ;
 	sh:order 0 ;
 	sh:path <https://w3id.org/lmodel/cve/baseScore> .
-_:c14n258 sh:datatype xsd:boolean ;
+_:c14n259 sh:datatype xsd:boolean ;
 	sh:description "Whether what this matches has the vulnerability, rather than only setting the scene." ;
 	sh:maxCount 1 ;
 	sh:minCount 1 ;
 	sh:nodeKind sh:Literal ;
 	sh:order 6 ;
 	sh:path nist_nvd:vulnerable .
-_:c14n259 rdf:first "Not Applicable" ;
-	rdf:rest _:c14n242 .
 _:c14n26 sh:datatype xsd:string ;
 	sh:description "A version string. On a score it is the CVSS version; on a product entry, the product's." ;
-	sh:in _:c14n290 ;
+	sh:in _:c14n291 ;
 	sh:maxCount 1 ;
 	sh:minCount 1 ;
 	sh:nodeKind sh:Literal ;
 	sh:order 0 ;
 	sh:path <https://w3id.org/lmodel/cve/version> .
-_:c14n260 sh:datatype xsd:string ;
+_:c14n260 rdf:first "Not Applicable" ;
+	rdf:rest _:c14n242 .
+_:c14n261 sh:datatype xsd:string ;
 	sh:description "The tool that wrote this decision." ;
 	sh:maxCount 1 ;
 	sh:nodeKind sh:Literal ;
 	sh:order 8 ;
 	sh:path nist_nvd:generator .
-_:c14n261 rdf:first rdf:type ;
-	rdf:rest rdf:nil .
 _:c14n262 rdf:first rdf:type ;
 	rdf:rest rdf:nil .
-_:c14n263 sh:class nist_nvd:NvdVersionChange ;
+_:c14n263 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n264 sh:class nist_nvd:NvdVersionChange ;
 	sh:description "Where the status changes within the range." ;
 	sh:minCount 1 ;
 	sh:nodeKind sh:BlankNodeOrIRI ;
 	sh:order 5 ;
 	sh:path nist_nvd:changes .
-_:c14n264 sh:description "How the parts of this configuration combine." ;
+_:c14n265 sh:description "How the parts of this configuration combine." ;
 	sh:in _:c14n531 ;
 	sh:maxCount 1 ;
 	sh:minCount 1 ;
 	sh:order 0 ;
 	sh:path nist_nvd:operator .
-_:c14n265 sh:datatype xsd:string ;
+_:c14n266 sh:datatype xsd:string ;
 	sh:description "The package's name within that collection." ;
 	sh:maxCount 1 ;
 	sh:nodeKind sh:Literal ;
 	sh:order 4 ;
 	sh:path nist_nvd:packageName ;
 	sh:pattern "^[\\s\\S]{1,2048}$" .
-_:c14n266 sh:description "How far working attack code has come, in CVSS 2.0's terms." ;
-	sh:in _:c14n732 ;
+_:c14n267 sh:description "How far working attack code has come, in CVSS 2.0's terms." ;
+	sh:in _:c14n733 ;
 	sh:maxCount 1 ;
 	sh:order 16 ;
 	sh:path <https://w3id.org/lmodel/cve/exploitability> .
-_:c14n267 rdf:first "Technical Description" ;
+_:c14n268 rdf:first "Technical Description" ;
 	rdf:rest _:c14n99 .
-_:c14n268 sh:datatype xsd:integer ;
+_:c14n269 sh:datatype xsd:integer ;
 	sh:description "How many results the request matched in all." ;
 	sh:maxCount 1 ;
 	sh:minCount 1 ;
 	sh:nodeKind sh:Literal ;
 	sh:order 5 ;
 	sh:path nist_nvd:totalResults .
-_:c14n269 rdf:first rdf:type ;
-	rdf:rest rdf:nil .
 _:c14n27 sh:datatype xsd:string ;
 	sh:description "The version below which the match ends, itself left out." ;
 	sh:maxCount 1 ;
 	sh:nodeKind sh:Literal ;
 	sh:order 4 ;
 	sh:path nist_nvd:versionEndExcluding .
-_:c14n270 sh:datatype xsd:string ;
+_:c14n270 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n271 sh:datatype xsd:string ;
 	sh:description "A way to resolve the vulnerability, from NVD's analyst." ;
 	sh:maxCount 1 ;
 	sh:nodeKind sh:Literal ;
 	sh:order 7 ;
 	sh:path nist_nvd:evaluatorSolution .
-_:c14n271 rdf:first "Modified" ;
+_:c14n272 rdf:first "Modified" ;
 	rdf:rest _:c14n24 .
-_:c14n272 sh:datatype xsd:string ;
+_:c14n273 sh:datatype xsd:string ;
 	sh:description "The last version the match covers." ;
 	sh:maxCount 1 ;
 	sh:nodeKind sh:Literal ;
 	sh:order 5 ;
 	sh:path nist_nvd:versionEndIncluding .
-_:c14n273 sh:description "The attack vector as the scorer's own environment changes it." ;
+_:c14n274 sh:description "The attack vector as the scorer's own environment changes it." ;
 	sh:in _:c14n428 ;
 	sh:maxCount 1 ;
 	sh:order 18 ;
 	sh:path <https://w3id.org/lmodel/cve/modifiedAttackVector> .
-_:c14n274 sh:datatype xsd:string ;
+_:c14n275 sh:datatype xsd:string ;
 	sh:description "A remark from NVD's analyst." ;
 	sh:maxCount 1 ;
 	sh:nodeKind sh:Literal ;
 	sh:order 6 ;
 	sh:path nist_nvd:evaluatorComment .
-_:c14n275 sh:datatype xsd:string ;
+_:c14n276 sh:datatype xsd:string ;
 	sh:description "The language of the text beside it, as a language code." ;
 	sh:maxCount 1 ;
 	sh:minCount 1 ;
 	sh:nodeKind sh:Literal ;
 	sh:order 1 ;
 	sh:path nist_nvd:lang .
-_:c14n276 sh:description "How much an attack could disrupt the service." ;
-	sh:in _:c14n577 ;
+_:c14n277 sh:description "How much an attack could disrupt the service." ;
+	sh:in _:c14n589 ;
 	sh:maxCount 1 ;
 	sh:order 9 ;
 	sh:path <https://w3id.org/lmodel/cve/availabilityImpact> .
-_:c14n277 rdf:first rdf:type ;
-	rdf:rest rdf:nil .
 _:c14n278 rdf:first rdf:type ;
 	rdf:rest rdf:nil .
-_:c14n279 rdf:first "IRRECOVERABLE" ;
-	rdf:rest _:c14n785 .
+_:c14n279 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
 _:c14n28 rdf:first rdf:type ;
 	rdf:rest rdf:nil .
-_:c14n280 rdf:first rdf:type ;
-	rdf:rest rdf:nil .
+_:c14n280 rdf:first "IRRECOVERABLE" ;
+	rdf:rest _:c14n788 .
 _:c14n281 rdf:first rdf:type ;
 	rdf:rest rdf:nil .
-_:c14n282 sh:datatype xsd:boolean ;
+_:c14n282 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n283 sh:datatype xsd:boolean ;
 	sh:description "Whether exploiting this gains every privilege." ;
 	sh:maxCount 1 ;
 	sh:nodeKind sh:Literal ;
 	sh:order 7 ;
 	sh:path nist_nvd:obtainAllPrivilege .
-_:c14n283 sh:defaultValue "NOT_DEFINED" ;
+_:c14n284 sh:defaultValue "NOT_DEFINED" ;
 	sh:description "How much work it takes a consumer to respond to the flaw." ;
 	sh:in _:c14n812 ;
 	sh:maxCount 1 ;
 	sh:order 32 ;
 	sh:path <https://w3id.org/lmodel/cve/vulnerabilityResponseEffort> .
-_:c14n284 rdf:first "UNREPORTED" ;
-	rdf:rest _:c14n733 .
-_:c14n285 sh:datatype xsd:float ;
+_:c14n285 rdf:first "UNREPORTED" ;
+	rdf:rest _:c14n723 .
+_:c14n286 sh:datatype xsd:float ;
 	sh:description "The CVSS exploitability subscore." ;
 	sh:maxCount 1 ;
 	sh:maxInclusive 10 ;
@@ -1309,68 +1317,60 @@ _:c14n285 sh:datatype xsd:float ;
 	sh:nodeKind sh:Literal ;
 	sh:order 3 ;
 	sh:path nist_nvd:exploitabilityScore .
-_:c14n286 rdf:first "USER" ;
-	rdf:rest _:c14n279 .
-_:c14n287 sh:datatype xsd:string ;
+_:c14n287 rdf:first "USER" ;
+	rdf:rest _:c14n280 .
+_:c14n288 sh:datatype xsd:string ;
 	sh:description "The email address or UUID of the organization that supplied this." ;
 	sh:maxCount 1 ;
 	sh:nodeKind sh:Literal ;
 	sh:order 1 ;
 	sh:path nist_nvd:sourceIdentifier .
-_:c14n288 sh:datatype xsd:string ;
+_:c14n289 sh:datatype xsd:string ;
 	sh:description "The vendor's name." ;
 	sh:maxCount 1 ;
 	sh:minCount 1 ;
 	sh:nodeKind sh:Literal ;
 	sh:order 1 ;
 	sh:path nist_nvd:organization .
-_:c14n289 sh:description "How much an attack could disrupt the service." ;
-	sh:in _:c14n598 ;
-	sh:maxCount 1 ;
-	sh:order 5 ;
-	sh:path <https://w3id.org/lmodel/cve/availabilityImpact> .
 _:c14n29 sh:datatype xsd:boolean ;
 	sh:description "Whether exploiting this needs a user to act." ;
 	sh:maxCount 1 ;
 	sh:nodeKind sh:Literal ;
 	sh:order 10 ;
 	sh:path nist_nvd:userInteractionRequired .
-_:c14n290 rdf:first "3.0" ;
+_:c14n290 sh:description "How much an attack could disrupt the service." ;
+	sh:in _:c14n601 ;
+	sh:maxCount 1 ;
+	sh:order 5 ;
+	sh:path <https://w3id.org/lmodel/cve/availabilityImpact> .
+_:c14n291 rdf:first "3.0" ;
 	rdf:rest rdf:nil .
-_:c14n291 sh:datatype xsd:string ;
+_:c14n292 sh:datatype xsd:string ;
 	sh:description "A Common Platform Enumeration (CPE) name, in its 2.3 formatted string." ;
 	sh:maxCount 1 ;
 	sh:minCount 1 ;
 	sh:nodeKind sh:Literal ;
 	sh:order 0 ;
 	sh:path nist_nvd:cpeName .
-_:c14n292 rdf:first rdf:type ;
+_:c14n293 rdf:first rdf:type ;
 	rdf:rest rdf:nil .
-_:c14n293 sh:description "The rating in words for the temporal score." ;
-	sh:in _:c14n484 ;
+_:c14n294 sh:description "The rating in words for the temporal score." ;
+	sh:in _:c14n479 ;
 	sh:maxCount 1 ;
 	sh:order 14 ;
 	sh:path <https://w3id.org/lmodel/cve/temporalSeverity> .
-_:c14n294 sh:class nist_nvd:NvdMatchString ;
+_:c14n295 sh:class nist_nvd:NvdMatchString ;
 	sh:description "The match string and what NVD holds about it." ;
 	sh:maxCount 1 ;
 	sh:minCount 1 ;
 	sh:nodeKind sh:IRI ;
 	sh:order 0 ;
 	sh:path nist_nvd:matchString .
-_:c14n295 sh:class nist_nvd:NvdCveTag ;
+_:c14n296 sh:class nist_nvd:NvdCveTag ;
 	sh:description "The labels the record's sources put on it." ;
 	sh:nodeKind sh:BlankNodeOrIRI ;
 	sh:order 13 ;
 	sh:path nist_nvd:cveTags .
-_:c14n296 sh:datatype xsd:string ;
-	sh:description "The page's address." ;
-	sh:maxCount 1 ;
-	sh:minCount 1 ;
-	sh:nodeKind sh:Literal ;
-	sh:order 1 ;
-	sh:path nist_nvd:ref ;
-	sh:pattern "^([A-Za-z][A-Za-z0-9+.-]+):(\\/\\/([^@]+@)?([A-Za-z0-9.\\-_~]+)(:\\d+)?)?((?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\\x27\\[\\]()*+,;=:@])+(?:\\/(?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\\x27\\[\\]()*+,;=:@])*)*|(?:\\/(?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\\x27()*+,;=:@])+)*)?(\\?(?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\\x27\\[\\]()*+,;=:@]|[/?])*)?(\\#(?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\\x27\\[\\]()*+,;=:@]|[/?])*)?$" .
 _:c14n297 sh:datatype xsd:dateTime ;
 	sh:description "When NVD first recorded this." ;
 	sh:maxCount 1 ;
@@ -1577,7 +1577,7 @@ _:c14n330 sh:datatype xsd:string ;
 	sh:path nist_nvd:eventName .
 _:c14n331 sh:description "How much control an attacker would gain, as partial or total." ;
 	sh:maxCount 1 ;
-	sh:or _:c14n616 ;
+	sh:or _:c14n620 ;
 	sh:order 2 ;
 	sh:path nist_nvd:technicalImpact .
 _:c14n332 sh:datatype xsd:integer ;
@@ -1685,7 +1685,7 @@ _:c14n348 sh:datatype xsd:integer ;
 	sh:path nist_nvd:totalResults .
 _:c14n349 sh:description "Whether an attacker could automate the attack, as yes or no." ;
 	sh:maxCount 1 ;
-	sh:or _:c14n620 ;
+	sh:or _:c14n624 ;
 	sh:order 1 ;
 	sh:path nist_nvd:automatable .
 _:c14n35 sh:description "Whether someone other than the attacker has to take part." ;
@@ -1694,7 +1694,7 @@ _:c14n35 sh:description "Whether someone other than the attacker has to take par
 	sh:order 5 ;
 	sh:path <https://w3id.org/lmodel/cve/userInteraction> .
 _:c14n350 sh:description "How much an attack could change that should not change." ;
-	sh:in _:c14n583 ;
+	sh:in _:c14n580 ;
 	sh:maxCount 1 ;
 	sh:order 8 ;
 	sh:path <https://w3id.org/lmodel/cve/integrityImpact> .
@@ -1756,14 +1756,14 @@ _:c14n359 sh:datatype xsd:float ;
 	sh:order 13 ;
 	sh:path <https://w3id.org/lmodel/cve/temporalScore> .
 _:c14n36 rdf:first "RED" ;
-	rdf:rest _:c14n789 .
+	rdf:rest _:c14n787 .
 _:c14n360 sh:description "Labels on this thing, from the list its class names." ;
 	sh:in _:c14n47 ;
 	sh:order 1 ;
 	sh:path nist_nvd:tags .
 _:c14n361 sh:defaultValue "NOT_DEFINED" ;
 	sh:description "How much is known about attacks on this flaw, in CVSS 4.0's terms." ;
-	sh:in _:c14n284 ;
+	sh:in _:c14n285 ;
 	sh:maxCount 1 ;
 	sh:order 20 ;
 	sh:path <https://w3id.org/lmodel/cve/exploitMaturity> .
@@ -1791,7 +1791,7 @@ _:c14n364 sh:datatype xsd:string ;
 	sh:order 0 ;
 	sh:path <https://w3id.org/lmodel/cve/version> .
 _:c14n365 sh:description "What level of access an attacker needs before using the flaw." ;
-	sh:in _:c14n517 ;
+	sh:in _:c14n520 ;
 	sh:maxCount 1 ;
 	sh:order 4 ;
 	sh:path <https://w3id.org/lmodel/cve/privilegesRequired> .
@@ -1838,7 +1838,7 @@ _:c14n372 sh:datatype xsd:dateTime ;
 	sh:path nist_nvd:timestamp ;
 	sh:pattern "^[0-9]{4}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[01])T([01][0-9]|2[0-3]):[0-5][0-9]:([0-5][0-9]|60)(\\.[0-9]+)?(Z|[+-][0-9]{2}:[0-9]{2})?$" .
 _:c14n373 rdf:first "Awaiting Analysis" ;
-	rdf:rest _:c14n271 .
+	rdf:rest _:c14n272 .
 _:c14n374 sh:datatype xsd:string ;
 	sh:description "A CPE match string, which may hold wildcards." ;
 	sh:maxCount 1 ;
@@ -1878,7 +1878,7 @@ _:c14n380 rdf:first "Rejected" ;
 _:c14n381 rdf:first rdf:type ;
 	rdf:rest rdf:nil .
 _:c14n382 sh:description "The availability impact as the scorer's own environment changes it." ;
-	sh:in _:c14n643 ;
+	sh:in _:c14n647 ;
 	sh:maxCount 1 ;
 	sh:order 25 ;
 	sh:path <https://w3id.org/lmodel/cve/modifiedAvailabilityImpact> .
@@ -1981,7 +1981,7 @@ _:c14n4 rdf:first rdf:type ;
 _:c14n40 rdf:first rdf:type ;
 	rdf:rest rdf:nil .
 _:c14n400 sh:description "How far working attack code has come." ;
-	sh:in _:c14n727 ;
+	sh:in _:c14n728 ;
 	sh:maxCount 1 ;
 	sh:order 10 ;
 	sh:path <https://w3id.org/lmodel/cve/exploitCodeMaturity> .
@@ -2052,7 +2052,7 @@ _:c14n411 sh:datatype xsd:string ;
 	sh:order 0 ;
 	sh:path nist_nvd:cpeName .
 _:c14n412 sh:description "How much is outside the attacker's control when using the flaw." ;
-	sh:in _:c14n504 ;
+	sh:in _:c14n507 ;
 	sh:maxCount 1 ;
 	sh:order 3 ;
 	sh:path <https://w3id.org/lmodel/cve/attackComplexity> .
@@ -2299,35 +2299,35 @@ _:c14n50 sh:description "The availability impact as the scorer's own environment
 	sh:maxCount 1 ;
 	sh:order 25 ;
 	sh:path <https://w3id.org/lmodel/cve/modifiedAvailabilityImpact> .
-_:c14n500 rdf:first "NONE" ;
+_:c14n500 rdf:first "NOT_DEFINED" ;
 	rdf:rest rdf:nil .
 _:c14n501 rdf:first "HIGH" ;
 	rdf:rest _:c14n502 .
-_:c14n502 rdf:first "MEDIUM" ;
+_:c14n502 rdf:first "LOW" ;
 	rdf:rest _:c14n503 .
-_:c14n503 rdf:first "LOW" ;
+_:c14n503 rdf:first "NONE" ;
 	rdf:rest rdf:nil .
 _:c14n504 rdf:first "HIGH" ;
 	rdf:rest _:c14n505 .
-_:c14n505 rdf:first "LOW" ;
+_:c14n505 rdf:first "MEDIUM" ;
+	rdf:rest _:c14n506 .
+_:c14n506 rdf:first "LOW" ;
 	rdf:rest rdf:nil .
-_:c14n506 rdf:first "HIGH" ;
-	rdf:rest _:c14n507 .
-_:c14n507 rdf:first "LOW" ;
+_:c14n507 rdf:first "HIGH" ;
+	rdf:rest _:c14n508 .
+_:c14n508 rdf:first "LOW" ;
 	rdf:rest rdf:nil .
-_:c14n508 rdf:first "HIGH" ;
-	rdf:rest _:c14n509 .
-_:c14n509 rdf:first "LOW" ;
+_:c14n509 rdf:first "HIGH" ;
 	rdf:rest _:c14n510 .
 _:c14n51 rdf:first "Undergoing Analysis" ;
 	rdf:rest _:c14n380 .
-_:c14n510 rdf:first "NONE" ;
+_:c14n510 rdf:first "LOW" ;
 	rdf:rest rdf:nil .
 _:c14n511 rdf:first "HIGH" ;
 	rdf:rest _:c14n512 .
 _:c14n512 rdf:first "LOW" ;
 	rdf:rest _:c14n513 .
-_:c14n513 rdf:first "NOT_DEFINED" ;
+_:c14n513 rdf:first "NONE" ;
 	rdf:rest rdf:nil .
 _:c14n514 rdf:first "HIGH" ;
 	rdf:rest _:c14n515 .
@@ -2339,7 +2339,7 @@ _:c14n517 rdf:first "HIGH" ;
 	rdf:rest _:c14n518 .
 _:c14n518 rdf:first "LOW" ;
 	rdf:rest _:c14n519 .
-_:c14n519 rdf:first "NONE" ;
+_:c14n519 rdf:first "NOT_DEFINED" ;
 	rdf:rest rdf:nil .
 _:c14n52 sh:datatype xsd:string ;
 	sh:description "The scores' metric values written as one compact string." ;
@@ -2353,7 +2353,7 @@ _:c14n520 rdf:first "HIGH" ;
 	rdf:rest _:c14n521 .
 _:c14n521 rdf:first "LOW" ;
 	rdf:rest _:c14n522 .
-_:c14n522 rdf:first "NOT_DEFINED" ;
+_:c14n522 rdf:first "NONE" ;
 	rdf:rest rdf:nil .
 _:c14n523 rdf:first "HIGH" ;
 	rdf:rest _:c14n524 .
@@ -2381,17 +2381,17 @@ _:c14n531 rdf:first "AND" ;
 _:c14n532 rdf:first "OR" ;
 	rdf:rest rdf:nil .
 _:c14n533 rdf:first "ADJACENT_NETWORK" ;
-	rdf:rest _:c14n209 .
-_:c14n534 rdf:first "NETWORK" ;
-	rdf:rest _:c14n533 .
-_:c14n535 rdf:first "ADJACENT_NETWORK" ;
-	rdf:rest _:c14n536 .
-_:c14n536 rdf:first "LOCAL" ;
-	rdf:rest _:c14n537 .
-_:c14n537 rdf:first "PHYSICAL" ;
-	rdf:rest rdf:nil .
-_:c14n538 rdf:first "NETWORK" ;
+	rdf:rest _:c14n534 .
+_:c14n534 rdf:first "LOCAL" ;
 	rdf:rest _:c14n535 .
+_:c14n535 rdf:first "PHYSICAL" ;
+	rdf:rest rdf:nil .
+_:c14n536 rdf:first "NETWORK" ;
+	rdf:rest _:c14n533 .
+_:c14n537 rdf:first "ADJACENT_NETWORK" ;
+	rdf:rest _:c14n209 .
+_:c14n538 rdf:first "NETWORK" ;
+	rdf:rest _:c14n537 .
 _:c14n539 rdf:first "ADJACENT_NETWORK" ;
 	rdf:rest _:c14n540 .
 _:c14n54 sh:datatype xsd:string ;
@@ -2448,7 +2448,7 @@ _:c14n558 rdf:first "MEDIUM" ;
 _:c14n559 rdf:first "LOW" ;
 	rdf:rest _:c14n558 .
 _:c14n56 rdf:first "MEDIUM_HIGH" ;
-	rdf:rest _:c14n787 .
+	rdf:rest _:c14n786 .
 _:c14n560 rdf:first "HIGH" ;
 	rdf:rest rdf:nil .
 _:c14n561 rdf:first "LOW" ;
@@ -2625,17 +2625,18 @@ _:c14n622 sh:datatype xsd:string ;
 	sh:nodeKind sh:Literal .
 _:c14n623 sh:datatype xsd:string ;
 	sh:nodeKind sh:Literal .
-_:c14n624 rdf:first _:c14n629 ;
+_:c14n624 rdf:first _:c14n627 ;
 	rdf:rest _:c14n625 .
-_:c14n625 rdf:first _:c14n628 ;
-	rdf:rest _:c14n626 .
-_:c14n626 rdf:first _:c14n627 ;
+_:c14n625 rdf:first _:c14n626 ;
 	rdf:rest rdf:nil .
-_:c14n627 sh:class nist_nvd:NvdChangeObject .
-_:c14n628 sh:datatype xsd:string ;
+_:c14n626 sh:datatype xsd:string ;
 	sh:nodeKind sh:Literal .
-_:c14n629 sh:datatype xsd:string ;
+_:c14n627 sh:datatype xsd:string ;
 	sh:nodeKind sh:Literal .
+_:c14n628 rdf:first _:c14n633 ;
+	rdf:rest _:c14n629 .
+_:c14n629 rdf:first _:c14n632 ;
+	rdf:rest _:c14n630 .
 _:c14n63 sh:datatype xsd:string ;
 	sh:description "The name NVD gives this kind of response." ;
 	sh:in _:c14n32 ;
@@ -2644,10 +2645,9 @@ _:c14n63 sh:datatype xsd:string ;
 	sh:nodeKind sh:Literal ;
 	sh:order 1 ;
 	sh:path nist_nvd:format .
-_:c14n630 rdf:first _:c14n633 ;
-	rdf:rest _:c14n631 .
-_:c14n631 rdf:first _:c14n632 ;
+_:c14n630 rdf:first _:c14n631 ;
 	rdf:rest rdf:nil .
+_:c14n631 sh:class nist_nvd:NvdChangeObject .
 _:c14n632 sh:datatype xsd:string ;
 	sh:nodeKind sh:Literal .
 _:c14n633 sh:datatype xsd:string ;
@@ -2877,29 +2877,29 @@ _:c14n721 rdf:first "NOT_DEFINED" ;
 _:c14n722 rdf:first "UNPROVEN" ;
 	rdf:rest _:c14n718 .
 _:c14n723 rdf:first "PROOF_OF_CONCEPT" ;
-	rdf:rest _:c14n724 .
-_:c14n724 rdf:first "FUNCTIONAL" ;
+	rdf:rest _:c14n241 .
+_:c14n724 rdf:first "PROOF_OF_CONCEPT" ;
 	rdf:rest _:c14n725 .
-_:c14n725 rdf:first "HIGH" ;
+_:c14n725 rdf:first "FUNCTIONAL" ;
 	rdf:rest _:c14n726 .
-_:c14n726 rdf:first "NOT_DEFINED" ;
+_:c14n726 rdf:first "HIGH" ;
+	rdf:rest _:c14n727 .
+_:c14n727 rdf:first "NOT_DEFINED" ;
 	rdf:rest rdf:nil .
-_:c14n727 rdf:first "UNPROVEN" ;
-	rdf:rest _:c14n723 .
-_:c14n728 rdf:first "PROOF_OF_CONCEPT" ;
-	rdf:rest _:c14n729 .
-_:c14n729 rdf:first "FUNCTIONAL" ;
+_:c14n728 rdf:first "UNPROVEN" ;
+	rdf:rest _:c14n724 .
+_:c14n729 rdf:first "PROOF_OF_CONCEPT" ;
 	rdf:rest _:c14n730 .
 _:c14n73 rdf:first "Deferred" ;
 	rdf:rest _:c14n373 .
-_:c14n730 rdf:first "HIGH" ;
+_:c14n730 rdf:first "FUNCTIONAL" ;
 	rdf:rest _:c14n731 .
-_:c14n731 rdf:first "NOT_DEFINED" ;
+_:c14n731 rdf:first "HIGH" ;
+	rdf:rest _:c14n732 .
+_:c14n732 rdf:first "NOT_DEFINED" ;
 	rdf:rest rdf:nil .
-_:c14n732 rdf:first "UNPROVEN" ;
-	rdf:rest _:c14n728 .
-_:c14n733 rdf:first "PROOF_OF_CONCEPT" ;
-	rdf:rest _:c14n241 .
+_:c14n733 rdf:first "UNPROVEN" ;
+	rdf:rest _:c14n729 .
 _:c14n734 rdf:first "MEDIUM" ;
 	rdf:rest _:c14n735 .
 _:c14n735 rdf:first "HIGH" ;
@@ -3011,7 +3011,7 @@ _:c14n778 rdf:first "MEDIUM" ;
 _:c14n779 rdf:first "HIGH" ;
 	rdf:rest _:c14n780 .
 _:c14n78 rdf:first "Mitigation" ;
-	rdf:rest _:c14n259 .
+	rdf:rest _:c14n260 .
 _:c14n780 rdf:first "NOT_DEFINED" ;
 	rdf:rest rdf:nil .
 _:c14n781 rdf:first "LOW" ;
@@ -3024,16 +3024,16 @@ _:c14n784 rdf:first "NOT_DEFINED" ;
 	rdf:rest rdf:nil .
 _:c14n785 rdf:first "NOT_DEFINED" ;
 	rdf:rest rdf:nil .
-_:c14n786 rdf:first "NOT_DEFINED" ;
+_:c14n786 rdf:first "HIGH" ;
+	rdf:rest _:c14n785 .
+_:c14n787 rdf:first "NOT_DEFINED" ;
 	rdf:rest rdf:nil .
-_:c14n787 rdf:first "HIGH" ;
-	rdf:rest _:c14n786 .
 _:c14n788 rdf:first "NOT_DEFINED" ;
 	rdf:rest rdf:nil .
 _:c14n789 rdf:first "NOT_DEFINED" ;
 	rdf:rest rdf:nil .
 _:c14n79 rdf:first "YES" ;
-	rdf:rest _:c14n790 .
+	rdf:rest _:c14n789 .
 _:c14n790 rdf:first "NOT_DEFINED" ;
 	rdf:rest rdf:nil .
 _:c14n791 rdf:first "NOT_DEFINED" ;
@@ -3055,7 +3055,7 @@ _:c14n798 rdf:first "unaffected" ;
 _:c14n799 rdf:first "unknown" ;
 	rdf:rest rdf:nil .
 _:c14n8 sh:description "The attack complexity as the scorer's own environment changes it." ;
-	sh:in _:c14n514 ;
+	sh:in _:c14n517 ;
 	sh:maxCount 1 ;
 	sh:order 19 ;
 	sh:path <https://w3id.org/lmodel/cve/modifiedAttackComplexity> .
@@ -3086,7 +3086,7 @@ _:c14n808 rdf:first "NONE" ;
 _:c14n809 rdf:first "PASSIVE" ;
 	rdf:rest _:c14n93 .
 _:c14n81 sh:description "How much an attack could disrupt the vulnerable system." ;
-	sh:in _:c14n580 ;
+	sh:in _:c14n577 ;
 	sh:maxCount 1 ;
 	sh:order 16 ;
 	sh:path <https://w3id.org/lmodel/cve/vulnAvailabilityImpact> .
@@ -3105,7 +3105,7 @@ _:c14n83 sh:class nist_nvd:NvdLangString ;
 	sh:order 14 ;
 	sh:path nist_nvd:descriptions .
 _:c14n84 sh:description "How much an attack could change that should not change." ;
-	sh:in _:c14n586 ;
+	sh:in _:c14n583 ;
 	sh:maxCount 1 ;
 	sh:order 8 ;
 	sh:path <https://w3id.org/lmodel/cve/integrityImpact> .
@@ -3156,7 +3156,7 @@ _:c14n91 sh:datatype xsd:string ;
 	sh:order 6 ;
 	sh:path nist_nvd:responseVersion .
 _:c14n92 sh:description "How much is outside the attacker's control when using the flaw." ;
-	sh:in _:c14n506 ;
+	sh:in _:c14n509 ;
 	sh:maxCount 1 ;
 	sh:order 3 ;
 	sh:path <https://w3id.org/lmodel/cve/attackComplexity> .

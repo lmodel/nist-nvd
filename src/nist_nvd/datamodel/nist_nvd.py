@@ -3882,7 +3882,7 @@ slots.nvdCpe__deprecates = Slot(uri=NIST_NVD.deprecates, name="nvdCpe__deprecate
 
 slots.nvdCpeReference__ref = Slot(uri=NIST_NVD.ref, name="nvdCpeReference__ref", curie=NIST_NVD.curie('ref'),
                    model_uri=NIST_NVD.nvdCpeReference__ref, domain=None, range=str,
-                   pattern=re.compile(r'^([A-Za-z][A-Za-z0-9+.-]+):(\/\/([^@]+@)?([A-Za-z0-9.\-_~]+)(:\d+)?)?((?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@])+(?:\/(?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@])*)*|(?:\/(?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\x27()*+,;=:@])+)*)?(\?(?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@]|[/?])*)?(\#(?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@]|[/?])*)?$'))
+                   pattern=re.compile(r'^([A-Za-z][A-Za-z0-9+.-]+):(\/\/([^@]+@)?([A-Za-z0-9.\-_~]+)(:\d+)?)?((?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@])+(?:\/(?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@])*)*|(?:\/(?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\x27()*+,;=:@])+)*)?(\?(?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@]|[/?])*)?(\#(?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\x27\[\]()*+,;=:@]|[/?])*)?$'))
 
 slots.nvdCpeMatchResponse__matchStrings = Slot(uri=NIST_NVD.matchStrings, name="nvdCpeMatchResponse__matchStrings", curie=NIST_NVD.curie('matchStrings'),
                    model_uri=NIST_NVD.nvdCpeMatchResponse__matchStrings, domain=None, range=Union[Union[dict, NvdMatchStringItem], list[Union[dict, NvdMatchStringItem]]])

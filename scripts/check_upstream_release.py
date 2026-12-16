@@ -20,6 +20,10 @@ The script prints a Markdown report, and exits:
   that is not a JSON object. That says nothing about NIST's files, so the
   report says the check could not run and does not call it a change.
 
+A request that NIST answers with 503 or 429 is sent again, 30 and then 60
+seconds later, while the run's three minutes of waiting last, before its
+check counts as not run.
+
 Text a server chose, such as a schema's title or an error message, is quoted
 as code on one line in the report, so the issue the workflow opens from it
 cannot mention anyone. A redirect is followed only to an https address on
@@ -35,6 +39,7 @@ import hashlib
 import http.client
 import json
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -51,12 +56,24 @@ HOST = "csrc.nist.gov"
 # The most the script reads of one answer. The largest file is about 15 kB.
 MAX_BYTES = 5_000_000
 
-# Each file's path under BASE, and its SHA-256 as read on 2026-11-03.
+# A 503 or 429 says that the server is busy or is limiting requests, not what
+# a file holds, and it can pass while the run goes on: one run has had some
+# files refused and others answered seconds apart. So a request that gets one
+# is sent again after each of these waits, in seconds. The waits of a whole
+# run stop at RETRY_BUDGET, so that a server that refuses every request still
+# leaves the job time to report within its timeout. Any other refusal or
+# failure is not sent again.
+RETRY_CODES = (429, 503)
+RETRY_WAITS = (30, 60)
+RETRY_BUDGET = 180
+
+# Each file's path under BASE, and its SHA-256 as read on 2026-11-03, or on
+# 2026-12-14 for the product schema, which NIST moved to edition 2.0.1.
 # tests/test_upstream.py holds the copies under upstream/ and the schema
 # modules' headers to these pins. Move them together when the schema moves.
 PINNED_SHA256 = {
     "cve_api_json_2.0.schema": "2b9c4e8ab7e6e42aa17ea787f58167beff47c119c6f291405f86ac19c6149e01",
-    "cpe_api_json_2.0.schema": "102ae482c48e8edfdd56ebae4e9d487675bf6499c4ee5479732a6b1b9e81df36",
+    "cpe_api_json_2.0.schema": "1868b1fd36ac8c809651c5388a374191c8e73dbfefe3a472bb26413e8c5313bc",
     "cpematch_api_json_2.0.schema": "3e0bbadfe51a7f73f9fb4417889a9f5fe37ed47de1e3cd125db97b3b130e15c0",
     "cve_history_api_json_2.0.schema": "6c037873ddf8c8fe9a54d26c3438dd8d77cf0a8b3e375c04e171d6dc7b71b415",
     "ssvc-v2.0.3.json": "9d38b0ba856929d63b02025057ee0ba0a7844fe41fd5f176798d4aea4f2bedb9",
@@ -96,12 +113,27 @@ class _ExpectedHostRedirect(urllib.request.HTTPRedirectHandler):
 # An opener in place of urlopen's, whose redirect handler follows any address.
 _open = urllib.request.build_opener(_ExpectedHostRedirect).open
 
+# The seconds of waiting this run has left, and the call that waits, which the
+# tests replace.
+_budget = RETRY_BUDGET
+_sleep = time.sleep
+
 
 def _get(url: str) -> bytes:
-    """The body of an answer, refused when it is larger than MAX_BYTES."""
+    """The body of an answer, refused when it is larger than MAX_BYTES. A 503
+    or 429 is asked again after each of RETRY_WAITS while the budget lasts."""
+    global _budget
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with _open(req, timeout=60) as resp:
-        body = resp.read(MAX_BYTES + 1)
+    for wait in (*RETRY_WAITS, None):
+        try:
+            with _open(req, timeout=60) as resp:
+                body = resp.read(MAX_BYTES + 1)
+            break
+        except urllib.error.HTTPError as err:
+            if err.code not in RETRY_CODES or wait is None or wait > _budget:
+                raise
+            _budget -= wait
+            _sleep(wait)
     if len(body) > MAX_BYTES:
         raise ValueError(f"the answer from {url} is larger than {MAX_BYTES} bytes")
     return body

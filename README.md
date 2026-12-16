@@ -19,7 +19,7 @@ This product uses the NVD API but is not endorsed or certified by the NVD.
 
 ## What it models
 
-The schema renders the JSON responses of the [NVD API 2.0](https://nvd.nist.gov/developers/start-here), from the [JSON schemas](https://csrc.nist.gov/schema/nvd/api/2.0/cve_api_json_2.0.schema) that the National Institute of Standards and Technology (NIST) publishes: vulnerabilities at edition 2.2.4, which NVD's data feeds share, products and match strings at 2.0, and change history at 2.0.1. Each CVSS score object comes from the `cve_cvss` module of [lmodel/cve](https://github.com/lmodel/cve).
+The schema renders the JSON responses of the [NVD API 2.0](https://nvd.nist.gov/developers/start-here), from the [JSON schemas](https://csrc.nist.gov/schema/nvd/api/2.0/cve_api_json_2.0.schema) that the National Institute of Standards and Technology (NIST) publishes: vulnerabilities at edition 2.2.4, which NVD's data feeds share, match strings at 2.0, and products and change history at 2.0.1. Each CVSS score object comes from the `cve_cvss` module of [lmodel/cve](https://github.com/lmodel/cve).
 
 NVD's keys and values are the schema's, such as `vulnStatus` and `Awaiting Analysis`, so a real response validates unchanged. `just test-nvd-feed` and a CI job validate every record of NVD's live modified feed. `upstream/` copies NIST's JSON schemas, and `tests/test_upstream.py` fails on any part of them with no element here. NIST changes those files in place, so a weekly workflow compares each with its pinned SHA-256 and opens an issue when one differs.
 

@@ -9,7 +9,7 @@
   "description": "A LinkML model of the JSON responses of the NVD API 2.0, from the JSON schemas NIST publishes: vulnerabilities, products, match strings and change history. NVD's own keys are the schema's keys, so a real response validates unchanged.",
   "title": "National Vulnerability Database (NVD)",
   "comments": [
-    "The version is the edition of NVD's vulnerability schema, as its title names it. Each module's header carries the edition of its own schema: 2.0 for the product and match-string responses, and 2.0.1 for the change history. scripts/check_upstream_release.py compares each file's SHA-256 with its pin, since NIST changes them in place with no release.",
+    "The version is the edition of NVD's vulnerability schema, as its title names it. Each module's header carries the edition of its own schema: 2.0.1 for the product response and the change history, and 2.0 for the match-string response. scripts/check_upstream_release.py compares each file's SHA-256 with its pin, since NIST changes them in place with no release.",
     "NVD has four kinds of response and no document that holds them, so each response module marks its own response as a tree root, and the generators write NvdCveResponse as the top class. Name the kind when validating, with linkml-validate -C NvdCpeResponse."
   ],
   "source": "https://csrc.nist.gov/schema/nvd/api/2.0/cve_api_json_2.0.schema",
@@ -8712,7 +8712,7 @@
           ],
           "range": "string",
           "required": true,
-          "pattern": "^([A-Za-z][A-Za-z0-9+.-]+):(\\/\\/([^@]+@)?([A-Za-z0-9.\\-_~]+)(:\\d+)?)?((?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\\x27\\[\\]()*+,;=:@])+(?:\\/(?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\\x27\\[\\]()*+,;=:@])*)*|(?:\\/(?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\\x27()*+,;=:@])+)*)?(\\?(?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\\x27\\[\\]()*+,;=:@]|[/?])*)?(\\#(?:[A-Za-z0-9-._~]|%[A-Fa-f0-9]|[!$&\\x27\\[\\]()*+,;=:@]|[/?])*)?$"
+          "pattern": "^([A-Za-z][A-Za-z0-9+.-]+):(\\/\\/([^@]+@)?([A-Za-z0-9.\\-_~]+)(:\\d+)?)?((?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\\x27\\[\\]()*+,;=:@])+(?:\\/(?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\\x27\\[\\]()*+,;=:@])*)*|(?:\\/(?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\\x27()*+,;=:@])+)*)?(\\?(?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\\x27\\[\\]()*+,;=:@]|[/?])*)?(\\#(?:[A-Za-z0-9-._|~]|%[A-Fa-f0-9]|[!$&\\x27\\[\\]()*+,;=:@]|[/?])*)?$"
         },
         "type": {
           "name": "type",
