@@ -22,6 +22,9 @@ generated:
   by: process:ktl-librarian
   at: "2026-11-03T22:34:15Z"
 status: draft
+verified:
+  - by: process:ktl-librarian
+    at: "2026-12-21T12:38:55Z"
 ---
 
 # Copies of NIST's JSON schemas
