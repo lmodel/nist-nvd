@@ -23,7 +23,7 @@ sources:
   - resource: src/nist_nvd/schema
 generated:
   by: process:ktl-librarian
-  at: "2026-11-03T22:34:15Z"
+  at: "2026-12-21T12:38:55Z"
 status: draft
 ---
 
@@ -36,7 +36,7 @@ The modules follow NVD's responses:[^about.md]
 | Module | Renders | Edition |
 | --- | --- | --- |
 | `nvd_cve` | the vulnerability response, which NVD's data feeds share | 2.2.4 |
-| `nvd_cpe` | the product response | 2.0 |
+| `nvd_cpe` | the product response | 2.0.1 |
 | `nvd_cpematch` | the match-string response | 2.0 |
 | `nvd_history` | the change-history response | 2.0.1 |
 | `nvd_core` | the fields of a page and the keys several responses share | none of its own |

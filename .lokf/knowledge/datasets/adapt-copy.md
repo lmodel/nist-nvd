@@ -13,12 +13,12 @@ sources:
     title: the knowledge bundle section
   - id: test_schema_rules.py
     resource: tests/test_schema_rules.py
-    title: RENAMED, SHARED_WITH_NEIGHBOURS and the lokf 0.9.0 test
+    title: RENAMED, SHARED_WITH_NEIGHBOURS and the lmodel/cve CVSS-classes test
   - resource: .lokf/justfile
   - resource: .lokf/pyproject.toml
 generated:
   by: process:ktl-librarian
-  at: "2026-11-06T21:22:40Z"
+  at: "2026-12-21T12:38:55Z"
 status: draft
 ---
 
@@ -28,7 +28,7 @@ status: draft
 
 The one root is `NvdCve`, because adapt replaces the schema's identifier slot, `id`, with LOKF's own and refuses a class that lists it without descending from `Concept`. The copy renames thirteen keys that LOKF also defines, such as `references` to `cve_references`, and keeps each key's IRI. The prefix is `cve` so that the CVSS module's `version` gets the name lmodel/cve's own copy gives it, and the prefix applies to NVD's keys too.[^project.justfile]
 
-`tests/test_schema_rules.py` lists every name the copy shares with LOKF or a neighbour's copy, and fails on a new one. It also records a limit of lokf 0.9.0: the copy gives the CVSS module's attributes this schema's namespace, where the source gives them `cve:`.[^test_schema_rules.py]
+`tests/test_schema_rules.py` lists every name the copy shares with LOKF or a neighbour's copy, and fails on a new one. `--prefix cve` also keeps the CVSS module's keys under the names lmodel/cve's own copy gives them, so both copies' CVSS classes share the same keys.[^test_schema_rules.py]
 
 [^project.justfile]: project.justfile, the knowledge bundle section
-[^test_schema_rules.py]: tests/test_schema_rules.py, RENAMED, SHARED_WITH_NEIGHBOURS and the lokf 0.9.0 test
+[^test_schema_rules.py]: tests/test_schema_rules.py, RENAMED, SHARED_WITH_NEIGHBOURS and the lmodel/cve CVSS-classes test
