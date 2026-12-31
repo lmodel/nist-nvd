@@ -21,6 +21,9 @@ generated:
   by: process:ktl-librarian
   at: "2026-11-04T21:49:44Z"
 status: draft
+verified:
+  - by: process:ktl-librarian
+    at: "2026-12-21T12:38:55Z"
 ---
 
 # Vendored CVSS module

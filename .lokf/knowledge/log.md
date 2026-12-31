@@ -1,5 +1,13 @@
 # Change Log
 
+## 2026-12-21
+
+* **Changed**: `tests/test_schema_rules.py` no longer records a lokf 0.9.0 namespace limit on the CVSS module; `test_the_copy_holds_lmodel_cves_cvss_classes` now asserts both copies share the same CVSS keys.
+* **Changed**: `docs/about.md` and `src/nist_nvd/schema/nvd_cpe.yaml` now give the product module's edition as 2.0.1, since NIST moved the product schema to that edition on 2026-12-14.
+* **Changed**: `upstream/README.md` now gives the product schema's edition as 2.0.1, not 2.0, matching the correction in datasets/nist-nvd-linkml-schema.md.
+* **Rewrite**: `.github/workflows/knowledge-librarian.yaml` no longer names a `TRUST_LADDER_SKILLS_REF` pin and now has six jobs (earlier, refresh, apply, publish, record, keep), not three; the skill installs from the `ktl` package `.lokf/pyproject.toml` pins.
+* **Changed**: `.github/workflows/knowledge-sync.yaml` now runs daily, not weekly, and holds a workflow file a release changes as an artifact on the pull request instead of waiting for a `KNOWLEDGE_SYNC_REVIEW_ENVIRONMENT`.
+
 ## 2026-11-15
 
 * **Changed**: sources and text follow the move of `.github/release` to `.release`.
